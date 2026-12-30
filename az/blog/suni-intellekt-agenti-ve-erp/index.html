@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="az" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0F2A44">
+<title>Süni intellekt agenti və ERP: məlumat daxil edilməsindən hesabata</title>
+<meta name="description" content="Sifariş daxil edilməsi, daxil olan fakturanın yoxlanması, anbar hərəkətləri və rəhbərlik hesabatları: süni intellekt agenti ERP ilə necə işləyir, proses necə qurulur, səlahiyyət necə məhdudlaşdırılır?">
+<link rel="canonical" href="https://emreceran.github.io/pilot-dijital/az/blog/suni-intellekt-agenti-ve-erp/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Süni intellekt agenti və ERP: sifariş, faktura və hesabat prosesləri agentlə">
+<meta property="og:description" content="Sifariş daxil edilməsi, daxil olan fakturanın yoxlanması, anbar hərəkətləri və rəhbərlik hesabatları: süni intellekt agenti ERP ilə necə işləyir, proses necə qurulur, səlahiyyət necə məhdudlaşdırılır?">
+<meta property="og:url" content="https://emreceran.github.io/pilot-dijital/az/blog/suni-intellekt-agenti-ve-erp/">
+<meta property="og:image" content="https://emreceran.github.io/pilot-dijital/assets/blog/ajan-erp-belgeler.jpg">
+<meta property="og:site_name" content="Pilot Dijital">
+<meta property="og:locale" content="az_AZ">
+<meta property="article:published_time" content="2026-12-04">
+<meta property="article:section" content="Süni intellekt agentləri">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Süni intellekt agenti və ERP: sifariş, faktura və hesabat prosesləri agentlə">
+<meta name="twitter:description" content="Sifariş daxil edilməsi, daxil olan fakturanın yoxlanması, anbar hərəkətləri və rəhbərlik hesabatları: süni intellekt agenti ERP ilə necə işləyir, proses necə qurulur, səlahiyyət necə məhdudlaşdırılır?">
+<meta name="twitter:image" content="https://emreceran.github.io/pilot-dijital/assets/blog/ajan-erp-belgeler.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Süni intellekt agenti və ERP: sifariş, faktura və hesabat prosesləri agentlə","description":"Sifariş daxil edilməsi, daxil olan fakturanın yoxlanması, anbar hərəkətləri və rəhbərlik hesabatları: süni intellekt agenti ERP ilə necə işləyir, proses necə qurulur, səlahiyyət necə məhdudlaşdırılır?","image":"https://emreceran.github.io/pilot-dijital/assets/blog/ajan-erp-belgeler.jpg","datePublished":"2026-12-04","dateModified":"2026-12-04","inLanguage":"az","author":{"@type":"Organization","name":"Pilot Dijital"},"publisher":{"@type":"Organization","name":"Pilot Dijital","logo":{"@type":"ImageObject","url":"https://emreceran.github.io/pilot-dijital/assets/icon-512.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://emreceran.github.io/pilot-dijital/az/blog/suni-intellekt-agenti-ve-erp/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Süni intellekt agenti hansı ERP sistemləri ilə işləyir?","acceptedAnswer":{"@type":"Answer","text":"Proqramlaşdırma interfeysi (API) olan sistemlərlə birbaşa işləyə bilər; Odoo onlardan biridir. İnterfeysi olmayan sistemlərdə agent ixrac edilmiş Excel və ya hesabatlar üzərindən işləyir."}},{"@type":"Question","name":"Agent sistemdə qeydi silə bilər?","acceptedAnswer":{"@type":"Answer","text":"Quraşdırmada bu səlahiyyət verilmir. Agent qeydləri oxuyur və qaralama açır; təsdiqləmə və silmə bir şəxsdə qalır."}},{"@type":"Question","name":"Hansı prosesdən başlamalıyıq?","acceptedAnswer":{"@type":"Answer","text":"Ən çox əllə məlumat daxil edilən prosesdən: çox şirkətdə bu, müştəri sifarişlərinin və ya təchizatçı fakturalarının sistemə daxil edilməsidir. Bu proseslərdə qazanc ilk həftədən görünür."}}],"inLanguage":"az"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../blog/blog.css">
+<!-- hreflang:bas -->
+<link rel="alternate" hreflang="tr" href="https://emreceran.github.io/pilot-dijital/blog/yapay-zeka-ajani-ve-erp/">
+<link rel="alternate" hreflang="en" href="https://emreceran.github.io/pilot-dijital/en/blog/ai-agent-and-erp/">
+<link rel="alternate" hreflang="az" href="https://emreceran.github.io/pilot-dijital/az/blog/suni-intellekt-agenti-ve-erp/">
+<link rel="alternate" hreflang="ar" href="https://emreceran.github.io/pilot-dijital/ar/blog/ai-agent-and-erp/">
+<link rel="alternate" hreflang="bs" href="https://emreceran.github.io/pilot-dijital/bs/blog/ai-agent-i-erp/">
+<link rel="alternate" hreflang="sr-ME" href="https://emreceran.github.io/pilot-dijital/me/blog/ai-agent-i-erp/">
+<link rel="alternate" hreflang="sq" href="https://emreceran.github.io/pilot-dijital/sq/blog/agjenti-ai-dhe-erp/">
+<link rel="alternate" hreflang="mk" href="https://emreceran.github.io/pilot-dijital/mk/blog/ai-agent-i-erp/">
+<link rel="alternate" hreflang="fr" href="https://emreceran.github.io/pilot-dijital/fr/blog/agent-ia-et-erp/">
+<link rel="alternate" hreflang="x-default" href="https://emreceran.github.io/pilot-dijital/en/blog/ai-agent-and-erp/">
+<!-- hreflang:son -->
+<!-- dil-stil:bas -->
+<style>
+.vl{position:relative;margin-inline-start:auto;font-size:.88rem}
+.vl+.btn{margin-inline-start:12px}
+.vl summary{list-style:none;cursor:pointer;padding:9px 12px;border:1px solid var(--border,#E6EAF0);border-radius:10px;color:var(--muted,#5B6575);font-weight:600;white-space:nowrap}
+.vl summary::-webkit-details-marker{display:none}
+.vl[open] summary,.vl summary:hover{color:var(--accent,#2563EB);border-color:var(--accent,#2563EB)}
+.vl div{position:absolute;top:calc(100% + 8px);inset-inline-end:0;background:var(--surface,#fff);border:1px solid var(--border,#E6EAF0);border-radius:12px;box-shadow:0 16px 40px rgba(15,23,42,.12);padding:6px;min-width:170px;z-index:60}
+.vl div a{display:block;padding:8px 12px;border-radius:8px;color:var(--text,#FFFFFF);font-weight:500;white-space:nowrap}
+.vl div a:hover,.vl div a[aria-current]{background:var(--surface2,#F5F7FA);color:var(--accent,#2563EB)}
+@media(max-width:520px){.vl summary{padding:8px 9px}.vl+.btn{margin-inline-start:8px;padding:9px 12px!important}}
+h1,h2,h3,.logo{font-family:'Source Sans 3','Segoe UI',system-ui,sans-serif}
+.nav-links{margin-inline-start:auto;margin-inline-end:26px}.vl{margin-inline-start:0}
+</style>
+<!-- dil-stil:son -->
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/pilot.css?v=8653b14c">
+<meta name="robots" content="noindex, follow">
+<script src="../../../assets/pilot.js?v=8653b14c"></script>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap">
+    <nav>
+      <a href="../../../az/" class="logo"><img class="logo-img" src="../../../assets/pilot-dijital-logo-koyu-zemin.svg" alt="Pilot Dijital"></a>
+      <div class="nav-links" id="pd-nav">
+        <div class="nav-item"><a href="../../../az/#hizmetler">Xidmətlər ▾</a><div class="dropdown">
+          <a href="../../../az/xidmetler/odoo-erp/">Odoo ERP məsləhəti</a>
+    <a href="../../../az/xidmetler/suni-intellekt-agentleri/">Süni intellekt agentləri</a>
+          <a href="../../../az/xidmetler/odoo-xususi-modul/">Odoo üçün xüsusi modul</a>
+          <a href="../../../az/xidmetler/odoo-mobil-tetbiq/">Odoo mobil tətbiqi</a>
+          <a href="../../../az/xidmetler/seyyar-satis-tetbiqi/">Səyyar satış tətbiqi</a>
+          <a href="../../../az/xidmetler/anbar-ucotu-barkod/">Anbar & Barkod</a>
+          <a href="../../../az/xidmetler/tapsiriq-crm/">Tapşırıqlar & CRM</a>
+          <a href="../../../az/xidmetler/erp-helleri/">ERP həlləri</a>
+          <a href="../../../az/xidmetler/reqemsal-transformasiya/">Rəqəmsal transformasiya</a>
+          <a href="../../../az/xidmetler/veb-sayt-crm/">Veb & CRM</a>
+          <a href="../../../az/reqemsal-gorunurluk-paketi/">Rəqəmsal Görünürlük Paketi</a></div></div>
+        <div class="nav-item"><a href="../../../az/#isler">Həllər ▾</a><div class="dropdown">
+          <a href="../../../az/heller/istehsal/">İstehsal üçün ERP</a>
+          <a href="../../../az/heller/muhendislik/">Mühəndislik & Podrat</a>
+          <a href="../../../az/heller/memarliq/">Memarlıq</a>
+    <a href="../../../az/heller/simali-afrika/">Şimali Afrika</a></div></div>
+        <a href="../../../az/musteriler/">Müştərilər</a>
+        <a href="../../../az/aletler/">Alətlər</a>
+        <a href="../../../az/blog/" class="active">Bloq</a>
+        <a href="../../../az/elaqe/">Əlaqə</a>
+      </div>
+      <!-- dil-secici:bas --><details class="vl"><summary aria-label="Language">AZ ▾</summary><div><a href="../../../blog/yapay-zeka-ajani-ve-erp/" hreflang="tr" lang="tr">Türkçe</a><a href="../../../en/blog/ai-agent-and-erp/" hreflang="en" lang="en">English</a><a href="../../../az/blog/suni-intellekt-agenti-ve-erp/" hreflang="az" lang="az" aria-current="true">Azərbaycanca</a><a href="../../../ar/blog/ai-agent-and-erp/" hreflang="ar" lang="ar">العربية</a><a href="../../../bs/blog/ai-agent-i-erp/" hreflang="bs" lang="bs">Bosanski</a><a href="../../../me/blog/ai-agent-i-erp/" hreflang="sr-ME" lang="sr-Latn-ME">Crnogorski</a><a href="../../../sq/blog/agjenti-ai-dhe-erp/" hreflang="sq" lang="sq">Shqip</a><a href="../../../mk/blog/ai-agent-i-erp/" hreflang="mk" lang="mk">Македонски</a><a href="../../../fr/blog/agent-ia-et-erp/" hreflang="fr" lang="fr">Français</a></div></details><!-- dil-secici:son -->
+      <button type="button" class="pd-menu" aria-label="Menu" aria-expanded="false" aria-controls="pd-nav"><i></i><i></i><i></i></button>
+      <a href="../../../az/elaqe/" class="btn btn-primary" style="padding:10px 22px">Təklif al</a>
+    </nav>
+  </div>
+</header>
+
+<article class="article">
+  <a href="../../../az/blog/" class="back">← Bütün yazılar</a>
+  <div class="kicker" style="margin-top:22px">Süni intellekt agentləri</div>
+  <h1>Süni intellekt agenti və ERP: sifariş, faktura və hesabat prosesləri agentlə</h1>
+  <div class="ameta"><span>4 dekabr 2026</span><span>·</span><span>6 dəq. oxu</span></div>
+
+  <p class="lead">ERP sistemi şirkətin bütün qeydlərini bir yerdə toplayır; amma bu qeydləri kimsə daxil etməlidir. Gələn sifariş e-poçtları, təchizatçı fakturaları, qaimələr və həftəlik hesabatlar çox şirkətdə hələ də əllə işlənir. Bu yazı süni intellekt agentinin ERP ilə birlikdə necə işlədiyini və hansı proseslərin bu şəkildə aparıla biləcəyini izah edir.</p>
+
+  <figure>
+    <img src="../../../assets/blog/ajan-erp-belgeler.jpg" alt="Stolun üstündə fakturalar, kalkulyator, klaviatura və qəhvə fincanı" width="960" height="540">
+  </figure>
+
+  <h2>ERP var, amma məlumat hələ də əllə daxil edilir</h2>
+  <p>ERP qurulan şirkətlərdə ən çox eşidilən şikayət budur: sistem yaxşıdır, amma ona məlumat daxil etmək vaxt aparır. Müştəridən gələn sifarişin bəndləri e-poçtdan bir-bir sistemə yazılır. Təchizatçı fakturası PDF kimi gəlir, kimsə açıb sətirləri daxil edir. Ay sonunda rəhbərlik hesabatı üçün yenə bir neçə cədvəl birləşdirilir. Qeyd natamam və ya gec daxil ediləndə ERP-nin göstərdiyi mənzərə reallığı əks etdirmir.</p>
+
+  <h2>Agent ERP-də nə edir?</h2>
+  <p>Agent ERP-yə bir istifadəçi kimi, amma yalnız icazə verilən işlər üçün daxil olur. Sənədi oxuyur, sistemdə müvafiq qeydi tapır və qaralama qeyd hazırlayır. Təsdiqləmə səlahiyyəti adətən bir şəxsdə qalır.</p>
+  <ul>
+    <li><strong>Sifariş daxil edilməsi:</strong> müştəridən gələn e-poçt və ya Excel sifarişini oxuyur, müştərini və məhsulları uyğunlaşdırır, qaralama satış sifarişi açır.</li>
+    <li><strong>Daxil olan faktura:</strong> təchizatçı fakturasını satınalma sifarişi və qaimə ilə müqayisə edir; miqdar və ya qiymət fərqi varsa, işarələyir.</li>
+    <li><strong>Anbar və göndəriş:</strong> qaimə və təhvil sənədlərindən anbar hərəkətlərini hazırlayır, natamam təhvilləri siyahıya alır.</li>
+    <li><strong>Hesabat:</strong> "bu ay hansı layihədə xərc büdcəni keçdi?" kimi suala ERP məlumatlarından cavab verir, həftəlik rəhbərlik hesabatını hazırlayır.</li>
+    <li><strong>İzləmə:</strong> vaxtı keçmiş debitor borclarını, cavabsız təklifləri və gecikən işləri tapır, müvafiq şəxsə tapşırıq açır.</li>
+  </ul>
+
+  <h2>ERP-də proses agentlə işləyən hala necə gətirilir?</h2>
+  <ol>
+    <li><strong>Prosesi seçin:</strong> ən çox əllə məlumat daxil edilən və ən çox gecikməyə səbəb olan prosesdən başlayın; çox şirkətdə bu, sifariş daxil edilməsi və ya daxil olan fakturadır.</li>
+    <li><strong>Səlahiyyəti məhdudlaşdırın:</strong> agentin hansı qeydləri oxuya biləcəyini, hansılarını qaralama kimi aça biləcəyini müəyyən edin. Silmə və təsdiqləmə səlahiyyəti verməyin.</li>
+    <li><strong>Uyğunlaşdırma qaydalarını yazın:</strong> müştəri və məhsul adları sənəddə necə keçir, sistemdə necə qeydə alınıb? Agent bu uyğunlaşdırmanı qaydalardan və keçmiş qeydlərdən öyrənir.</li>
+    <li><strong>Təsdiq ekranını qurun:</strong> agentin hazırladığı qaralamalar bir siyahıda toplanır; məsul şəxs yoxlayıb təsdiqləyir.</li>
+    <li><strong>İzləyin:</strong> hər qeyddə agentin nə etdiyi jurnala yazılır; kimin nəyi təsdiqlədiyi geriyə dönük görünür.</li>
+  </ol>
+
+  <h2>Niyə əvvəl ERP, sonra agent?</h2>
+  <p>Agentin faydalı olması üçün məlumat vahid və səliqəli bir yerdə durmalıdır. Müştəri, məhsul, qiymət və layihə məlumatları dağınıq Excel fayllarındadırsa, agent də dağınıq işləyir. Buna görə möhkəm qurulmuş ERP agent üçün ən yaxşı zəmindir: agent məlumatı bəlli strukturdan oxuyur, bəlli struktura yazır. Hələ ERP istifadə etməyən şirkətlər üçün də agent Excel-dən ERP-yə keçiddə köhnə məlumatların təmizlənib köçürülməsində faydalıdır.</p>
+
+  <h2>Təhlükəsizlik və qeydiyyat</h2>
+  <p>Agent ona verilən istifadəçi səlahiyyətindən kənara çıxa bilməz. Şirkət məlumatlarının hansı serverdə emal ediləcəyi əvvəlcədən müəyyən edilir; agentin etdiyi hər əməliyyat ERP-də qeydə alınır. Şəxsi məlumat olan proseslərdə KVKK qaydalarına əsasən hansı məlumatın emal ediləcəyi ayrıca müəyyən edilir.</p>
+
+  <h2>Tez-tez verilən suallar</h2>
+<h3>Süni intellekt agenti hansı ERP sistemləri ilə işləyir?</h3>
+<p>Proqramlaşdırma interfeysi (API) olan sistemlərlə birbaşa işləyə bilər; Odoo onlardan biridir. İnterfeysi olmayan sistemlərdə agent ixrac edilmiş Excel və ya hesabatlar üzərindən işləyir.</p>
+<h3>Agent sistemdə qeydi silə bilər?</h3>
+<p>Quraşdırmada bu səlahiyyət verilmir. Agent qeydləri oxuyur və qaralama açır; təsdiqləmə və silmə bir şəxsdə qalır.</p>
+<h3>Hansı prosesdən başlamalıyıq?</h3>
+<p>Ən çox əllə məlumat daxil edilən prosesdən: çox şirkətdə bu, müştəri sifarişlərinin və ya təchizatçı fakturalarının sistemə daxil edilməsidir. Bu proseslərdə qazanc ilk həftədən görünür.</p>
+
+  <p class="ilgili-hizmet"><strong>Əlaqəli xidmətlərimiz:</strong> <a href="../../../az/xidmetler/suni-intellekt-agentleri/">süni intellekt agentlərinin qurulması</a>, <a href="../../../az/xidmetler/erp-helleri/">KOB üçün ERP həlləri</a>.</p>
+
+  <div class="cta-box">
+    <h3>ERP-nizdə əllə məlumat daxil edilməsini azaldaq</h3>
+    <p>Ən çox əllə daxil edilən qeydinizi birlikdə tapaq.</p>
+    <a href="../../../az/elaqe/" class="btn btn-primary">Layihənizi müzakirə edək</a>
+  </div>
+</article>
+
+<div class="related">
+  <h4>Əlaqəli yazılar</h4>
+  <a href="../../../az/blog/is-proseslerini-suni-intellekt-agentlerine-hevale-etmek/">Proseslər süni intellekt agentlərinə necə həvalə edilir? 5 addım →</a>
+  <a href="../../../az/blog/excelden-erpye/">Excel-dən ERP-yə: cədvəllər niyə kifayət etmir? →</a>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-brand">
+        <a href="../../../az/" class="logo"><img class="logo-img" src="../../../assets/pilot-dijital-logo-koyu-zemin.svg" alt="Pilot Dijital"></a>
+        <p>ERP, mobil və veb sahəsində başdan-ayağa rəqəmsal həllər. İdeyadan məhsula qədər, bir əldən.</p>
+      </div>
+      <div class="col">
+        <h4>Xidmətlər</h4>
+        <a href="../../../az/xidmetler/odoo-erp/">Odoo ERP məsləhəti</a>
+    <a href="../../../az/xidmetler/suni-intellekt-agentleri/">Süni intellekt agentləri</a>
+        <a href="../../../az/xidmetler/odoo-xususi-modul/">Odoo üçün xüsusi modul</a>
+        <a href="../../../az/xidmetler/odoo-mobil-tetbiq/">Odoo mobil tətbiqi</a>
+        <a href="../../../az/xidmetler/seyyar-satis-tetbiqi/">Səyyar satış tətbiqi</a>
+        <a href="../../../az/xidmetler/anbar-ucotu-barkod/">Anbar & Barkod</a>
+        <a href="../../../az/xidmetler/tapsiriq-crm/">Tapşırıqlar & CRM</a>
+        <a href="../../../az/xidmetler/erp-helleri/">ERP həlləri</a>
+        <a href="../../../az/xidmetler/reqemsal-transformasiya/">Rəqəmsal transformasiya</a>
+        <a href="../../../az/xidmetler/veb-sayt-crm/">Veb & CRM</a>
+      </div>
+      <div class="col">
+        <h4>Həllər</h4>
+        <a href="../../../az/heller/istehsal/">İstehsal üçün ERP</a>
+        <a href="../../../az/heller/muhendislik/">Mühəndislik & Podrat</a>
+        <a href="../../../az/heller/memarliq/">Memarlıq</a>
+    <a href="../../../az/heller/simali-afrika/">Şimali Afrika</a>
+      </div>
+      <div class="col">
+        <h4>Şirkət</h4>
+        <a href="../../../az/#surec">Proses</a>
+        <a href="../../../az/#neden">Niyə biz</a>
+        <a href="../../../az/#isler">İşlərimiz</a>
+        <a href="../../../az/blog/">Bloq</a>
+      </div>
+      <div class="col">
+        <h4>Əlaqə</h4>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=İçerenköy+Eryılmazlar+Sokak+No+3+Ataşehir+İstanbul" target="_blank" rel="noopener">İçerenköy, Eryılmazlar Sk.<br>No:3 D:11, 34752 Ataşehir/İstanbul</a>
+        
+        <a href="../../../az/elaqe/">Əlaqə səhifəsi</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Pilot Dijital — Bütün hüquqlar qorunur. Dizayn & Proqram təminatı. · <a href="../../../az/mexfilik/">Məxfilik</a></div>
+  </div>
+</footer>
+
+<script>
+  const h=document.getElementById('hdr');
+  addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>10));
+</script>
+</body>
+</html>

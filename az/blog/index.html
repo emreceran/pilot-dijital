@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="az" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0F2A44">
+<title>Bloq — Şirkətlər üçün rəqəmsallaşma bələdçisi | Pilot Dijital</title>
+<meta name="description" content="Şirkətlərin rəqəmsallaşması haqqında praktik yazılar: ERP, proseslərin idarə edilməsi, istehsal və layihə gəlirliliyi, sənəd dizaynı və böyümə problemləri.">
+<link rel="canonical" href="https://emreceran.github.io/pilot-dijital/az/blog/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bloq — Şirkətlər üçün rəqəmsallaşma bələdçisi | Pilot Dijital">
+<meta property="og:description" content="ERP, proseslərin idarə edilməsi, sahə–ofis inteqrasiyası, istehsal və layihə gəlirliliyi, korporativ sənəd dizaynı haqqında praktik yazılar.">
+<meta property="og:url" content="https://emreceran.github.io/pilot-dijital/az/blog/">
+<meta property="og:image" content="https://emreceran.github.io/pilot-dijital/assets/pilot-paylasim.png">
+<meta property="og:site_name" content="Pilot Dijital">
+<meta property="og:locale" content="az_AZ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bloq — Şirkətlər üçün rəqəmsallaşma bələdçisi | Pilot Dijital">
+<meta name="twitter:description" content="ERP, proseslərin idarə edilməsi, sahə–ofis inteqrasiyası, istehsal və layihə gəlirliliyi, korporativ sənəd dizaynı haqqında praktik yazılar.">
+<meta name="twitter:image" content="https://emreceran.github.io/pilot-dijital/assets/pilot-paylasim.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../blog/blog.css">
+<!-- hreflang:bas -->
+<link rel="alternate" hreflang="tr" href="https://emreceran.github.io/pilot-dijital/blog/">
+<link rel="alternate" hreflang="en" href="https://emreceran.github.io/pilot-dijital/en/blog/">
+<link rel="alternate" hreflang="az" href="https://emreceran.github.io/pilot-dijital/az/blog/">
+<link rel="alternate" hreflang="ar" href="https://emreceran.github.io/pilot-dijital/ar/blog/">
+<link rel="alternate" hreflang="bs" href="https://emreceran.github.io/pilot-dijital/bs/blog/">
+<link rel="alternate" hreflang="sr-ME" href="https://emreceran.github.io/pilot-dijital/me/blog/">
+<link rel="alternate" hreflang="sq" href="https://emreceran.github.io/pilot-dijital/sq/blog/">
+<link rel="alternate" hreflang="mk" href="https://emreceran.github.io/pilot-dijital/mk/blog/">
+<link rel="alternate" hreflang="fr" href="https://emreceran.github.io/pilot-dijital/fr/blog/">
+<link rel="alternate" hreflang="x-default" href="https://emreceran.github.io/pilot-dijital/en/blog/">
+<!-- hreflang:son -->
+<!-- dil-stil:bas -->
+<style>
+.vl{position:relative;margin-inline-start:auto;font-size:.88rem}
+.vl+.btn{margin-inline-start:12px}
+.vl summary{list-style:none;cursor:pointer;padding:9px 12px;border:1px solid var(--border,#E6EAF0);border-radius:10px;color:var(--muted,#5B6575);font-weight:600;white-space:nowrap}
+.vl summary::-webkit-details-marker{display:none}
+.vl[open] summary,.vl summary:hover{color:var(--accent,#2563EB);border-color:var(--accent,#2563EB)}
+.vl div{position:absolute;top:calc(100% + 8px);inset-inline-end:0;background:var(--surface,#fff);border:1px solid var(--border,#E6EAF0);border-radius:12px;box-shadow:0 16px 40px rgba(15,23,42,.12);padding:6px;min-width:170px;z-index:60}
+.vl div a{display:block;padding:8px 12px;border-radius:8px;color:var(--text,#FFFFFF);font-weight:500;white-space:nowrap}
+.vl div a:hover,.vl div a[aria-current]{background:var(--surface2,#F5F7FA);color:var(--accent,#2563EB)}
+@media(max-width:520px){.vl summary{padding:8px 9px}.vl+.btn{margin-inline-start:8px;padding:9px 12px!important}}
+h1,h2,h3,.logo{font-family:'Source Sans 3','Segoe UI',system-ui,sans-serif}
+.nav-links{margin-inline-start:auto;margin-inline-end:26px}.vl{margin-inline-start:0}
+</style>
+<!-- dil-stil:son -->
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/pilot.css?v=8653b14c">
+<meta name="robots" content="noindex, follow">
+<script src="../../assets/pilot.js?v=8653b14c"></script>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap">
+    <nav>
+      <a href="../../az/" class="logo"><img class="logo-img" src="../../assets/pilot-dijital-logo-koyu-zemin.svg" alt="Pilot Dijital"></a>
+      <div class="nav-links" id="pd-nav">
+        <div class="nav-item"><a href="../../az/#hizmetler">Xidmətlər ▾</a><div class="dropdown">
+          <a href="../../az/xidmetler/odoo-erp/">Odoo ERP məsləhəti</a>
+    <a href="../../az/xidmetler/suni-intellekt-agentleri/">Süni intellekt agentləri</a>
+          <a href="../../az/xidmetler/odoo-xususi-modul/">Odoo üçün xüsusi modul</a>
+          <a href="../../az/xidmetler/odoo-mobil-tetbiq/">Odoo mobil tətbiqi</a>
+          <a href="../../az/xidmetler/seyyar-satis-tetbiqi/">Səyyar satış tətbiqi</a>
+          <a href="../../az/xidmetler/anbar-ucotu-barkod/">Anbar & Barkod</a>
+          <a href="../../az/xidmetler/tapsiriq-crm/">Tapşırıqlar & CRM</a>
+          <a href="../../az/xidmetler/erp-helleri/">ERP həlləri</a>
+          <a href="../../az/xidmetler/reqemsal-transformasiya/">Rəqəmsal transformasiya</a>
+          <a href="../../az/xidmetler/veb-sayt-crm/">Veb & CRM</a>
+          <a href="../../az/reqemsal-gorunurluk-paketi/">Rəqəmsal Görünürlük Paketi</a></div></div>
+        <div class="nav-item"><a href="../../az/#isler">Həllər ▾</a><div class="dropdown">
+          <a href="../../az/heller/istehsal/">İstehsal üçün ERP</a>
+          <a href="../../az/heller/muhendislik/">Mühəndislik & Podrat</a>
+          <a href="../../az/heller/memarliq/">Memarlıq</a>
+    <a href="../../az/heller/simali-afrika/">Şimali Afrika</a></div></div>
+        <a href="../../az/musteriler/">Müştərilər</a>
+        <a href="../../az/aletler/">Alətlər</a>
+        <a href="../../az/blog/" class="active">Bloq</a>
+        <a href="../../az/elaqe/">Əlaqə</a>
+      </div>
+      <!-- dil-secici:bas --><details class="vl"><summary aria-label="Language">AZ ▾</summary><div><a href="../../blog/" hreflang="tr" lang="tr">Türkçe</a><a href="../../en/blog/" hreflang="en" lang="en">English</a><a href="../../az/blog/" hreflang="az" lang="az" aria-current="true">Azərbaycanca</a><a href="../../ar/blog/" hreflang="ar" lang="ar">العربية</a><a href="../../bs/blog/" hreflang="bs" lang="bs">Bosanski</a><a href="../../me/blog/" hreflang="sr-ME" lang="sr-Latn-ME">Crnogorski</a><a href="../../sq/blog/" hreflang="sq" lang="sq">Shqip</a><a href="../../mk/blog/" hreflang="mk" lang="mk">Македонски</a><a href="../../fr/blog/" hreflang="fr" lang="fr">Français</a></div></details><!-- dil-secici:son -->
+      <button type="button" class="pd-menu" aria-label="Menu" aria-expanded="false" aria-controls="pd-nav"><i></i><i></i><i></i></button>
+      <a href="../../az/elaqe/" class="btn btn-primary" style="padding:10px 22px">Təklif al</a>
+    </nav>
+  </div>
+</header>
+
+<section class="blog-hero">
+  <div class="wrap">
+    <div class="kicker">Bloq</div>
+    <h1>Şirkətlər üçün rəqəmsallaşma bələdçisi</h1>
+    <p>Şirkətlər böyüdükcə cədvəllərin, əlaqəsiz sistemlərin və əllə görülən işlərin harada ilişdiyini, bunları necə həll etdiyimizi sadə dillə yazırıq. İstehsaldan mühəndisliyə, memarlıqdan sahə işlərinə qədər, sizin dünyanızdan nümunələrlə.</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="posts">
+
+    <a class="post" href="../../az/blog/suni-intellektle-odoo-modul/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Süni intellekt + Odoo</span>
+        <h2>Həftələr deyil, günlər: süni intellektlə Odoo Community-yə xüsusi modul</h2>
+        <p>Çatışmayan ekran, hesabat və iş axını artıq bir neçə günə hazırdır. Süni intellektlə modul hazırlanması necə gedir, keyfiyyət necə qorunur?</p>
+        <div class="meta"><span>7 dek 2026</span><span>·</span><span>3 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/claude-odoo-community/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Süni intellekt + Odoo</span>
+        <h2>Claude + Odoo Community: ERP-nizə sual verin, işi ona həvalə edin</h2>
+        <p>Telefondan hesabat, sənəddən qeyd, çertyojdan qiymət təklifi, xüsusi modul: Claude ilə Odoo Community-də görülə biləcək 8 iş.</p>
+        <div class="meta"><span>7 dek 2026</span><span>·</span><span>4 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/erebce-fransizca-erp/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Şimali Afrika</span>
+        <h2>Ekranı anlamayan qeyd aparmır: komandanızın dilində ERP</h2>
+        <p>Şimali Afrikada komanda proqramı anlamasa, uçot aparılmır. Hər işçinin öz dilində işlədiyi ERP necə qurulur?</p>
+        <div class="meta"><span>7 dek 2026</span><span>·</span><span>3 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/suni-intellekt-agenti-ve-erp/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Süni intellekt agentləri</span>
+        <h2>Süni intellekt agenti və ERP: sifariş, faktura və hesabat prosesləri agentlə</h2>
+        <p>Sifariş daxil edilməsi, daxil olan faktura, anbar və hesabatlar: agent ERP ilə necə işləyir, səlahiyyəti necə məhdudlaşdırılır?</p>
+        <div class="meta"><span>4 dek 2026</span><span>·</span><span>6 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/qiymet-teklifi-prosesinde-suni-intellekt-agenti/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Süni intellekt agentləri</span>
+        <h2>Qiymət təklifi prosesində süni intellekt agenti: çertyojdan smetaya, smetadan təklifə</h2>
+        <p>Çertyojdan smeta və həcmlər, qiymət uyğunlaşdırması, texniki şərtlərin yoxlanması və düzəlişlər: təklif prosesi agentlə necə gedir?</p>
+        <div class="meta"><span>4 dek 2026</span><span>·</span><span>6 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/is-proseslerini-suni-intellekt-agentlerine-hevale-etmek/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Süni intellekt agentləri</span>
+        <h2>İş prosesləri süni intellekt agentlərinə necə həvalə edilir? 5 addımda</h2>
+        <p>Hansı prosesdən başlamalı, agentə nə verilməli, nəzarət harada qalır? Təkrarlanan işi agentə həvalə etməyin 5 addımı.</p>
+        <div class="meta"><span>4 dek 2026</span><span>·</span><span>6 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/maliyye-ucotu-proqrami/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Maliyyə və mühasibat</span>
+        <h2>Maliyyə və idarəetmə uçotu üçün proqram niyə vacibdir?</h2>
+        <p>Kassada pul var, bəs üç həftə sonra? Pul axını, debitor borclara nəzarət və fakturalamanı bir qeyddə toplamaq.</p>
+        <div class="meta"><span>7 okt 2026</span><span>·</span><span>6 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/layihe-gelirliliyi-olcme/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Layihə gəlirliliyi</span>
+        <h2>Şirkət qazanır, layihə batır: layihənin gəlirliliyi iş gedərkən necə ölçülür?</h2>
+        <p>İlin sonundakı mənfəət hansı layihənin ziyana düşdüyünü göstərmir. İş gedərkən görmək üçün aparılmalı dörd qeyd.</p>
+        <div class="meta"><span>7 okt 2026</span><span>·</span><span>4 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/tapsiriq-idareetme-proqrami/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Tapşırıqların idarə edilməsi</span>
+        <h2>İşlər niyə nəzarətsiz qalır? Tapşırıqların idarə edilməsi proqramı nə işə yarayır</h2>
+        <p>Şifahi və WhatsApp-da verilən işlər niyə unudulur, tapşırığın qeydə alınması nəyi dəyişir, komanda buna necə öyrəşir?</p>
+        <div class="meta"><span>7 okt 2026</span><span>·</span><span>5 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/layihe-idareetme-proqrami/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Layihələrin idarə edilməsi</span>
+        <h2>Layihələrin idarə edilməsi proqramı nə vaxt zəruri olur?</h2>
+        <p>Excel qrafiki niyə aktual qalmır, kiçik gecikmə təhvil vaxtını necə sürüşdürür, eyni komanda üç layihə arasında necə bölünür?</p>
+        <div class="meta"><span>7 okt 2026</span><span>·</span><span>6 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/istehsal-idareetme-proqrami/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">İstehsalın idarə edilməsi</span>
+        <h2>İstehsalın idarə edilməsi proqramı nə vaxt zəruri olur?</h2>
+        <p>Excel və kağız iş sifarişi ilə gedən istehsalda pul harada itir, proqram nə işə yarayır, haradan başlamalı?</p>
+        <div class="meta"><span>7 okt 2026</span><span>·</span><span>7 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/wordpress-statik-sayt/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Veb &amp; Performans</span>
+        <h2>WordPress-dən statik sayta: Sİ ilə daha sürətli və SEO-ya uyğun</h2>
+        <p>WordPress saytı ləngidir. Sİ dövründə statik saytlar daha asan, daha sürətli, dizayn baxımından daha güclü və SEO-ya uyğun hazırlanır.</p>
+        <div class="meta"><span>24 avq 2026</span><span>·</span><span>7 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/ixrac-veb-sayti/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Veb &amp; İxrac</span>
+        <h2>İxracat edən şirkətlər üçün veb-sayt necə olmalıdır?</h2>
+        <p>Xarici alıcı sizi əvvəlcə ekranından tanıyır. Çoxdilli quruluş, texniki məzmun və etimad elementləri ilə satış gətirən ixrac saytı üçün bələdçi.</p>
+        <div class="meta"><span>25 iyl 2026</span><span>·</span><span>7 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/b2b-marketpleysler/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">B2B &amp; E-ixrac</span>
+        <h2>B2B marketpleyslər nə işə yarayır, niyə vacibdir?</h2>
+        <p>Alibaba-dan Europages-ə qədər, yeni alıcıya çatmağın ən sürətli yollarından biri. Necə işləyir, kimə uyğundur və öz saytınızla birlikdə necə istifadə olunur?</p>
+        <div class="meta"><span>25 iyl 2026</span><span>·</span><span>6 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/reqemsal-reklam-hesabati/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Rəqəmsal reklam</span>
+        <h2>Rəqəmsal reklam hesabatı necə olmalıdır?</h2>
+        <p>Reklam büdcəniz geri qayıdırmı? Düzgün göstəricilər (ROAS, CPA, konversiya) və mənalı hesabatla reklamın işləyib-işləmədiyini görməyin yolu.</p>
+        <div class="meta"><span>25 iyl 2026</span><span>·</span><span>7 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/aciq-menbe-proqramlar/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Açıq mənbə</span>
+        <h2>Kodu açıq olanı süni intellekt də oxuyur: açıq mənbəli proqramlar niyə qalib gəlir?</h2>
+        <p>Lisenziya yoxdur, asılılıq yoxdur. Süni intellekt dövründə əsas üstünlük: açıq kodu süni intellekt oxuyub uyğunlaşdıra bilir.</p>
+        <div class="meta"><span>25 iyl 2026</span><span>·</span><span>3 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/tapsiriq-idareetmesi-crm/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Proseslər &amp; CRM</span>
+        <h2>İş unudulmur, müştəri itmir: CRM ilə tapşırıqların idarəsi</h2>
+        <p>Hər işi məsul şəxs, tarix və müştəri ilə bir yerdə saxlamaq. Nəyi həll edir, 5 addımda necə qurulur?</p>
+        <div class="meta"><span>25 iyl 2026</span><span>·</span><span>3 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/sayt-sureti-seo/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Performans &amp; SEO</span>
+        <h2>Ləng sayt müştəri itirir: sürət və texniki SEO</h2>
+        <p>Açılması 3 saniyədən çox çəkən sayt həm ziyarətçini, həm Google-dakı yerini itirir. Core Web Vitals, sürət və texniki SEO ilə həm sürətli, həm tapılan sayt.</p>
+        <div class="meta"><span>25 iyl 2026</span><span>·</span><span>6 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/google-biznes-profili/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Yerli SEO</span>
+        <h2>Google Biznes Profili: yerli müştərilər sizi necə tapır?</h2>
+        <p>Müştərilər "yaxınlığımda" deyə axtarır. Google Biznes Profilini düzgün qurmaq, rəyləri idarə etmək və yerli axtarışlarda önə çıxaraq müştəri qazanmaq.</p>
+        <div class="meta"><span>25 iyl 2026</span><span>·</span><span>5 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/korporativ-epoct-google-workspace/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Korporativ e-poçt</span>
+        <h2>@gmail.com etibarı ilk sətirdə bitirir: korporativ e-poçt niyə vacibdir?</h2>
+        <p>Pulsuz ünvan etibarı, brendi və müştəri tarixçəsini itirdir. Korporativ e-poçt nə qazandırır, məktublar niyə spama düşür?</p>
+        <div class="meta"><span>25 iyl 2026</span><span>·</span><span>3 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/excelden-erpye/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Proseslərin idarə edilməsi</span>
+        <h2>Excel hesablayır, işi idarə etmir: Excel-dən ERP-yə keçid vaxtı</h2>
+        <p>Excel-in çatmadığı 5 əlamət və ERP-yə mərhələli keçidin 3 qaydası.</p>
+        <div class="meta"><span>24 iyl 2026</span><span>·</span><span>3 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/qiymet-teklifi-hazirlamaq/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Satış & Təklif</span>
+        <h2>Gec göndərilən təklif itirilmiş təklifdir: qiymət təklifini dəqiqələrə endirmək</h2>
+        <p>Dağınıq qiymətlər, əl ilə marja, məzənnə riski, şablon yoxdur. Qiymət təklifini saatlardan dəqiqələrə endirən 4 hissə.</p>
+        <div class="meta"><span>22 iyl 2026</span><span>·</span><span>3 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/sahe-ofis-qopuqlugu/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Sahə əməliyyatları</span>
+        <h2>Sahə ilə ofis arasındakı qopuqluq şirkətinizə nəyə başa gəlir</h2>
+        <p>Sahədəki iş, xərc və iş saatı məlumatı ofisə günlər sonra çatanda qərarlar gecikir. Anlıq məlumat axını nəyi dəyişir?</p>
+        <div class="meta"><span>20 iyl 2026</span><span>·</span><span>5 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/odoo-community-xerci/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Xərc & Texnika</span>
+        <h2>Lisenziya deyil, süni intellekt əlavə edin: Odoo Community indi hara qədər gedir?</h2>
+        <p>Community-nin çatışmazlıqlarını süni intellektlə yazılan modullar və köməkçilər bağlayır. Enterprise nə vaxt həqiqətən lazımdır?</p>
+        <div class="meta"><span>18 iyl 2026</span><span>·</span><span>3 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/layihe-esasli-istehsal-ucotu/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">İstehsal</span>
+        <h2>Prefabrik və sifarişlə istehsal edənlər üçün: sifarişdən göndərişə layihə əsaslı istehsal uçotu</h2>
+        <p>Layihə əsasında istehsal edən şirkətlərə anbar uçotu yox, layihənin izlənməsi lazımdır. İstehsalı, göndərişi və quraşdırmanı bir sistemdə izləmək.</p>
+        <div class="meta"><span>16 iyl 2026</span><span>·</span><span>6 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/muhendislik-layihe-gelirliliyi/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Mühəndislik & Podrat</span>
+        <h2>Mühəndislik və podrat şirkətləri: layihə mənfəətini iş bitəndə yox, əvvəldən görün</h2>
+        <p>Adam-saat, material və xərcin bir-birinə qarışdığı layihələrdə mənfəəti əvvəlcədən görmək. Plan və fakt necə idarə olunur?</p>
+        <div class="meta"><span>14 iyl 2026</span><span>·</span><span>6 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/memarliq-veb-sayt-crm/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Memarlıq</span>
+        <h2>Memarlıq ofisləri üçün sabit müştəri axını: veb-sayt + CRM</h2>
+        <p>İşlər tövsiyə ilə gəlir, amma tövsiyəni idarə etmək olmur. Portfolionuzu düzgün təqdim edən sayt və sorğuları əldən verməyən CRM.</p>
+        <div class="meta"><span>12 iyl 2026</span><span>·</span><span>5 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/korporativ-sened-dizayni/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Korporativ dizayn</span>
+        <h2>Qiymət təklifiniz, hesab-fakturanız, qaiməniz brendinizi əks etdirirmi?</h2>
+        <p>Müştərinizin əlində ən çox qalan şey loqonuz yox, sənədlərinizdir. Brendinizin ən çox görünən, ən az fikir verilən üzü.</p>
+        <div class="meta"><span>10 iyl 2026</span><span>·</span><span>5 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+    <a class="post" href="../../az/blog/anbar-ucotu-barkod/">
+      <div class="cover"></div>
+      <div class="body">
+        <span class="tag">Anbar &amp; Ehtiyat</span>
+        <h2>Anbarda "bu mal haradadır?" sualı: barkodlu anbar uçotu</h2>
+        <p>İnventarizasiyada düz gəlməyən, itən, artıq sifariş edilən mal. Barkodlu mobil anbar uçotu ilə anbarınızı real vaxtda və dəqiq aparmağın yolu.</p>
+        <div class="meta"><span>8 iyl 2026</span><span>·</span><span>5 dəq</span></div>
+        <span class="read">Yazını oxu →</span>
+      </div>
+    </a>
+
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-brand">
+        <a href="../../az/" class="logo"><img class="logo-img" src="../../assets/pilot-dijital-logo-koyu-zemin.svg" alt="Pilot Dijital"></a>
+        <p>ERP, mobil və veb sahəsində başdan-ayağa rəqəmsal həllər. İdeyadan məhsula qədər, bir əldən.</p>
+      </div>
+      <div class="col">
+        <h4>Xidmətlər</h4>
+        <a href="../../az/xidmetler/odoo-erp/">Odoo ERP məsləhəti</a>
+    <a href="../../az/xidmetler/suni-intellekt-agentleri/">Süni intellekt agentləri</a>
+        <a href="../../az/xidmetler/odoo-xususi-modul/">Odoo üçün xüsusi modul</a>
+        <a href="../../az/xidmetler/odoo-mobil-tetbiq/">Odoo mobil tətbiqi</a>
+        <a href="../../az/xidmetler/seyyar-satis-tetbiqi/">Səyyar satış tətbiqi</a>
+        <a href="../../az/xidmetler/anbar-ucotu-barkod/">Anbar & Barkod</a>
+        <a href="../../az/xidmetler/tapsiriq-crm/">Tapşırıqlar & CRM</a>
+        <a href="../../az/xidmetler/erp-helleri/">ERP həlləri</a>
+        <a href="../../az/xidmetler/reqemsal-transformasiya/">Rəqəmsal transformasiya</a>
+        <a href="../../az/xidmetler/veb-sayt-crm/">Veb & CRM</a>
+      </div>
+      <div class="col">
+        <h4>Həllər</h4>
+        <a href="../../az/heller/istehsal/">İstehsal üçün ERP</a>
+        <a href="../../az/heller/muhendislik/">Mühəndislik & Podrat</a>
+        <a href="../../az/heller/memarliq/">Memarlıq</a>
+    <a href="../../az/heller/simali-afrika/">Şimali Afrika</a>
+      </div>
+      <div class="col">
+        <h4>Şirkət</h4>
+        <a href="../../az/#surec">Proses</a>
+        <a href="../../az/#neden">Niyə biz</a>
+        <a href="../../az/#isler">İşlərimiz</a>
+        <a href="../../az/blog/">Bloq</a>
+      </div>
+      <div class="col">
+        <h4>Əlaqə</h4>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=İçerenköy+Eryılmazlar+Sokak+No+3+Ataşehir+İstanbul" target="_blank" rel="noopener">İçerenköy, Eryılmazlar Sk.<br>No:3 D:11, 34752 Ataşehir/İstanbul</a>
+        
+        <a href="../../az/elaqe/">Əlaqə səhifəsi</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Pilot Dijital — Bütün hüquqlar qorunur. Dizayn & Proqram təminatı. · <a href="../../az/mexfilik/">Məxfilik</a></div>
+  </div>
+</footer>
+
+<script>
+  const h=document.getElementById('hdr');
+  addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>10));
+</script>
+</body>
+</html>

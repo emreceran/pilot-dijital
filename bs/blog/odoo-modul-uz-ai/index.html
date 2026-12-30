@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="bs" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0F2A44">
+<title>Odoo modul po mjeri uz AI: sedmice postaju dani</title>
+<meta name="description" content="Ekrani, izvještaji i tokovi posla koji nedostaju u Odoo Community sada se uz AI pišu za nekoliko dana. Proces, kontrola kvaliteta i granice.">
+<link rel="canonical" href="https://emreceran.github.io/pilot-dijital/bs/blog/odoo-modul-uz-ai/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Dani umjesto sedmica: modul po mjeri za Odoo Community uz AI">
+<meta property="og:description" content="Ekrani, izvještaji i tokovi posla koji nedostaju u Odoo Community sada se uz AI pišu za nekoliko dana. Proces, kontrola kvaliteta i granice.">
+<meta property="og:url" content="https://emreceran.github.io/pilot-dijital/bs/blog/odoo-modul-uz-ai/">
+<meta property="og:image" content="https://emreceran.github.io/pilot-dijital/assets/blog/ajan-surec-masa.jpg">
+<meta property="og:site_name" content="Pilot Dijital">
+<meta property="og:locale" content="bs_BA">
+<meta property="article:published_time" content="2026-12-07">
+<meta property="article:section" content="AI + Odoo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dani umjesto sedmica: modul po mjeri za Odoo Community uz AI">
+<meta name="twitter:description" content="Ekrani, izvještaji i tokovi posla koji nedostaju u Odoo Community sada se uz AI pišu za nekoliko dana. Proces, kontrola kvaliteta i granice.">
+<meta name="twitter:image" content="https://emreceran.github.io/pilot-dijital/assets/blog/ajan-surec-masa.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Dani umjesto sedmica: modul po mjeri za Odoo Community uz AI","description":"Ekrani, izvještaji i tokovi posla koji nedostaju u Odoo Community sada se uz AI pišu za nekoliko dana. Proces, kontrola kvaliteta i granice.","image":"https://emreceran.github.io/pilot-dijital/assets/blog/ajan-surec-masa.jpg","datePublished":"2026-12-07","dateModified":"2026-12-07","inLanguage":"bs","author":{"@type":"Organization","name":"Pilot Dijital"},"publisher":{"@type":"Organization","name":"Pilot Dijital","logo":{"@type":"ImageObject","url":"https://emreceran.github.io/pilot-dijital/assets/icon-512.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://emreceran.github.io/pilot-dijital/bs/blog/odoo-modul-uz-ai/"},"keywords":"Odoo modul po mjeri, Odoo Community, razvoj softvera uz AI, Claude Code"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../blog/blog.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Čiji je kod koji napiše AI?","acceptedAnswer":{"@type":"Answer","text":"Vaš. Modul se piše za vašu firmu, a izvorni kod ostaje kod vas."}},{"@type":"Question","name":"Šta se dešava pri nadogradnji verzije?","acceptedAnswer":{"@type":"Answer","text":"Moduli po mjeri prenose se na novu verziju; AI ubrzava i taj prenos, a sve se prije produkcije isproba u testnom okruženju."}}],"inLanguage":"bs"}
+</script>
+<!-- hreflang:bas -->
+<link rel="alternate" hreflang="tr" href="https://emreceran.github.io/pilot-dijital/blog/yapay-zeka-ile-odoo-modul/">
+<link rel="alternate" hreflang="en" href="https://emreceran.github.io/pilot-dijital/en/blog/ai-odoo-custom-modules/">
+<link rel="alternate" hreflang="az" href="https://emreceran.github.io/pilot-dijital/az/blog/suni-intellektle-odoo-modul/">
+<link rel="alternate" hreflang="ar" href="https://emreceran.github.io/pilot-dijital/ar/blog/ai-odoo-custom-modules/">
+<link rel="alternate" hreflang="bs" href="https://emreceran.github.io/pilot-dijital/bs/blog/odoo-modul-uz-ai/">
+<link rel="alternate" hreflang="sr-ME" href="https://emreceran.github.io/pilot-dijital/me/blog/odoo-modul-uz-ai/">
+<link rel="alternate" hreflang="sq" href="https://emreceran.github.io/pilot-dijital/sq/blog/modul-odoo-me-ai/">
+<link rel="alternate" hreflang="mk" href="https://emreceran.github.io/pilot-dijital/mk/blog/odoo-modul-so-ai/">
+<link rel="alternate" hreflang="fr" href="https://emreceran.github.io/pilot-dijital/fr/blog/modules-odoo-ia/">
+<link rel="alternate" hreflang="x-default" href="https://emreceran.github.io/pilot-dijital/en/blog/ai-odoo-custom-modules/">
+<!-- hreflang:son -->
+<!-- dil-stil:bas -->
+<style>
+.vl{position:relative;margin-inline-start:auto;font-size:.88rem}
+.vl+.btn{margin-inline-start:12px}
+.vl summary{list-style:none;cursor:pointer;padding:9px 12px;border:1px solid var(--border,#E6EAF0);border-radius:10px;color:var(--muted,#5B6575);font-weight:600;white-space:nowrap}
+.vl summary::-webkit-details-marker{display:none}
+.vl[open] summary,.vl summary:hover{color:var(--accent,#2563EB);border-color:var(--accent,#2563EB)}
+.vl div{position:absolute;top:calc(100% + 8px);inset-inline-end:0;background:var(--surface,#fff);border:1px solid var(--border,#E6EAF0);border-radius:12px;box-shadow:0 16px 40px rgba(15,23,42,.12);padding:6px;min-width:170px;z-index:60}
+.vl div a{display:block;padding:8px 12px;border-radius:8px;color:var(--text,#FFFFFF);font-weight:500;white-space:nowrap}
+.vl div a:hover,.vl div a[aria-current]{background:var(--surface2,#F5F7FA);color:var(--accent,#2563EB)}
+@media(max-width:520px){.vl summary{padding:8px 9px}.vl+.btn{margin-inline-start:8px;padding:9px 12px!important}}
+.nav-links{margin-inline-start:auto;margin-inline-end:26px}.vl{margin-inline-start:0}
+</style>
+<!-- dil-stil:son -->
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/pilot.css?v=8653b14c">
+<meta name="robots" content="noindex, follow">
+<script src="../../../assets/pilot.js?v=8653b14c"></script>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap">
+    <nav>
+      <a href="../../../bs/" class="logo"><img class="logo-img" src="../../../assets/pilot-dijital-logo-koyu-zemin.svg" alt="Pilot Dijital"></a>
+      <div class="nav-links" id="pd-nav">
+        <div class="nav-item"><a href="../../../bs/#hizmetler">Usluge ▾</a><div class="dropdown">
+          <a href="../../../bs/usluge/odoo-erp/">Odoo ERP konsalting</a>
+    <a href="../../../bs/usluge/ai-agenti/">AI agenti</a>
+          <a href="../../../bs/usluge/odoo-modul-po-mjeri/">Odoo modul po mjeri</a>
+          <a href="../../../bs/usluge/odoo-mobilna-aplikacija/">Odoo mobilna aplikacija</a>
+          <a href="../../../bs/usluge/aplikacija-za-terensku-prodaju/">Aplikacija za terensku prodaju</a>
+          <a href="../../../bs/usluge/skladiste-barkod/">Skladište & barkod</a>
+          <a href="../../../bs/usluge/zadaci-crm/">Zadaci & CRM</a>
+          <a href="../../../bs/usluge/erp-rjesenja/">ERP rješenja</a>
+          <a href="../../../bs/usluge/digitalna-transformacija/">Digitalna transformacija</a>
+          <a href="../../../bs/usluge/web-crm/">Web & CRM</a>
+          <a href="../../../bs/paket-digitalne-vidljivosti/">Paket digitalne vidljivosti</a></div></div>
+        <div class="nav-item"><a href="../../../bs/#isler">Rješenja ▾</a><div class="dropdown">
+          <a href="../../../bs/rjesenja/proizvodnja/">ERP za proizvodnju</a>
+          <a href="../../../bs/rjesenja/inzenjering/">Inženjering & izvođenje radova</a>
+          <a href="../../../bs/rjesenja/arhitektura/">Arhitektura</a>
+    <a href="../../../bs/rjesenja/sjeverna-afrika/">Sjeverna Afrika</a></div></div>
+        <a href="../../../bs/reference/">Reference</a>
+        <a href="../../../bs/alati/">Alati</a>
+        <a href="../../../bs/blog/" class="active">Blog</a>
+        <a href="../../../bs/kontakt/">Kontakt</a>
+      </div>
+      <!-- dil-secici:bas --><details class="vl"><summary aria-label="Language">BS ▾</summary><div><a href="../../../blog/yapay-zeka-ile-odoo-modul/" hreflang="tr" lang="tr">Türkçe</a><a href="../../../en/blog/ai-odoo-custom-modules/" hreflang="en" lang="en">English</a><a href="../../../az/blog/suni-intellektle-odoo-modul/" hreflang="az" lang="az">Azərbaycanca</a><a href="../../../ar/blog/ai-odoo-custom-modules/" hreflang="ar" lang="ar">العربية</a><a href="../../../bs/blog/odoo-modul-uz-ai/" hreflang="bs" lang="bs" aria-current="true">Bosanski</a><a href="../../../me/blog/odoo-modul-uz-ai/" hreflang="sr-ME" lang="sr-Latn-ME">Crnogorski</a><a href="../../../sq/blog/modul-odoo-me-ai/" hreflang="sq" lang="sq">Shqip</a><a href="../../../mk/blog/odoo-modul-so-ai/" hreflang="mk" lang="mk">Македонски</a><a href="../../../fr/blog/modules-odoo-ia/" hreflang="fr" lang="fr">Français</a></div></details><!-- dil-secici:son -->
+      <button type="button" class="pd-menu" aria-label="Menu" aria-expanded="false" aria-controls="pd-nav"><i></i><i></i><i></i></button>
+      <a href="../../../bs/kontakt/" class="btn btn-primary" style="padding:10px 22px">Zatražite ponudu</a>
+    </nav>
+  </div>
+</header>
+
+<article class="article">
+  <a href="../../../bs/blog/" class="back">← Svi tekstovi</a>
+  <div class="kicker" style="margin-top:22px">AI + Odoo</div>
+  <h1>Dani umjesto sedmica: modul po mjeri za Odoo Community uz AI</h1>
+  <div class="ameta"><span>Ažurirano: 7. decembar 2026.</span><span>·</span><span>3 min čitanja</span></div>
+
+  <div class="ozet">
+    <div class="ozet-bas">Sažetak</div>
+    <p>Najveća snaga Odoo Community je to što se može proširiti modulima po mjeri firme; najveći trošak bilo je vrijeme tog razvoja. <strong>Alati za programiranje uz AI znatno su skratili to vrijeme:</strong> uz opis poslovnog pravila, otvoreni kod Odoo-a i kontrolu iskusnog programera, ekrani, izvještaji i tokovi posla po mjeri mogu se pripremiti za nekoliko dana umjesto sedmica. Brzina dolazi od AI, tačnost od procesa: kod bez testnog okruženja, pregleda i postepenog puštanja ne ide u produkciju.</p>
+    <p class="anahtar"><strong>Ključne riječi:</strong> Odoo modul po mjeri, Odoo Community, razvoj softvera uz AI, Claude Code</p>
+  </div>
+
+  <h2>1. Zašto modul po mjeri?</h2>
+  <p>Svaka firma ima svoje pravilo: cijena prema dimenzijama, proizvodnja po projektu, vlastiti izgled ponude. Standardni Odoo to ne zna, a ni Studio u Enterprise verziji ne vodi daleko.</p>
+
+  <h2>2. Kako teče razvoj uz AI? 5 koraka</h2>
+  <ol>
+    <li><strong>Poslovno pravilo se zapiše:</strong> ekran, polja, pravila i jedan stvarni primjer.</li>
+    <li><strong>AI pravi nacrt:</strong> čita odgovarajući kod Odoo-a i piše modul.</li>
+    <li><strong>Programer pregleda:</strong> kod se isproba u testnom okruženju.</li>
+    <li><strong>Korisnik testira sa stvarnim podacima:</strong> ispravke se rade u istom krugu.</li>
+    <li><strong>U produkciju se ide postepeno:</strong> prvo rezervna kopija, zatim puštanje u rad.</li>
+  </ol>
+
+  <blockquote>Brzina dolazi od AI, tačnost od procesa.</blockquote>
+
+  <h2>3. Šta se ovako najviše ubrzava?</h2>
+  <ul>
+    <li><strong>Dokumenti:</strong> ponuda, otpremnica, radni nalog i izvještaji.</li>
+    <li><strong>Ekrani:</strong> kontrolne ploče, kanban, mobilne forme prilagođene terenu.</li>
+    <li><strong>Pravila:</strong> obavezna polja, tok odobravanja, automatski zadaci.</li>
+    <li><strong>Prenos i integracija:</strong> podaci iz Excela, izvoz u računovodstveni program.</li>
+  </ul>
+
+  <h2>4. Granice</h2>
+  <p>Računovodstvena i poreska pravila traže odobrenje stručnjaka. Pri nadogradnji verzije prenose se i moduli po mjeri; AI i to ubrzava, ali treba planirati.</p>
+
+
+  <h2>Česta pitanja</h2>
+  <h3>Čiji je kod koji napiše AI?</h3>
+  <p>Vaš. Modul se piše za vašu firmu, a izvorni kod ostaje kod vas.</p>
+  <h3>Šta se dešava pri nadogradnji verzije?</h3>
+  <p>Moduli po mjeri prenose se na novu verziju; AI ubrzava i taj prenos, a sve se prije produkcije isproba u testnom okruženju.</p>
+
+  <p class="ilgili-hizmet"><strong>Naše povezane usluge:</strong> <a href="../../../bs/usluge/odoo-modul-po-mjeri/">razvoj Odoo modula po mjeri</a>, <a href="../../../bs/usluge/odoo-erp/">Odoo ERP konsalting i implementacija</a>.</p>
+
+  <div class="cta-box">
+    <h3>Koji vam ekran nedostaje?</h3>
+    <p>Opišite jedno svoje poslovno pravilo i zajedno ćemo napraviti nacrt modula.</p>
+    <a href="../../../bs/kontakt/" class="btn btn-primary">Razgovarajmo o vašem projektu</a>
+  </div>
+</article>
+
+<div class="related">
+  <h4>Povezani tekstovi</h4>
+  <a href="../../../bs/blog/claude-odoo-community/">Claude + Odoo Community: 8 poslova koje AI može preuzeti →</a>
+  <a href="../../../bs/blog/odoo-community-cijena/">Odoo Community + AI: da li je Enterprise licenca neophodna? →</a>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-brand">
+        <a href="../../../bs/" class="logo"><img class="logo-img" src="../../../assets/pilot-dijital-logo-koyu-zemin.svg" alt="Pilot Dijital"></a>
+        <p>Digitalna rješenja od početka do kraja: ERP, mobilne aplikacije i web. Od ideje do proizvoda, na jednom mjestu.</p>
+      </div>
+      <div class="col">
+        <h4>Usluge</h4>
+        <a href="../../../bs/usluge/odoo-erp/">Odoo ERP konsalting</a>
+    <a href="../../../bs/usluge/ai-agenti/">AI agenti</a>
+        <a href="../../../bs/usluge/odoo-modul-po-mjeri/">Odoo modul po mjeri</a>
+        <a href="../../../bs/usluge/odoo-mobilna-aplikacija/">Odoo mobilna aplikacija</a>
+        <a href="../../../bs/usluge/aplikacija-za-terensku-prodaju/">Aplikacija za terensku prodaju</a>
+        <a href="../../../bs/usluge/skladiste-barkod/">Skladište & barkod</a>
+        <a href="../../../bs/usluge/zadaci-crm/">Zadaci & CRM</a>
+        <a href="../../../bs/usluge/erp-rjesenja/">ERP rješenja</a>
+        <a href="../../../bs/usluge/digitalna-transformacija/">Digitalna transformacija</a>
+        <a href="../../../bs/usluge/web-crm/">Web & CRM</a>
+      </div>
+      <div class="col">
+        <h4>Rješenja</h4>
+        <a href="../../../bs/rjesenja/proizvodnja/">ERP za proizvodnju</a>
+        <a href="../../../bs/rjesenja/inzenjering/">Inženjering & izvođenje radova</a>
+        <a href="../../../bs/rjesenja/arhitektura/">Arhitektura</a>
+    <a href="../../../bs/rjesenja/sjeverna-afrika/">Sjeverna Afrika</a>
+      </div>
+      <div class="col">
+        <h4>O firmi</h4>
+        <a href="../../../bs/#surec">Proces</a>
+        <a href="../../../bs/#neden">Zašto mi</a>
+        <a href="../../../bs/#isler">Projekti</a>
+        <a href="../../../bs/blog/">Blog</a>
+      </div>
+      <div class="col">
+        <h4>Kontakt</h4>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=İçerenköy+Eryılmazlar+Sokak+No+3+Ataşehir+İstanbul" target="_blank" rel="noopener">İçerenköy, Eryılmazlar Sk.<br>No:3 D:11, 34752 Ataşehir/İstanbul</a>
+        
+        <a href="../../../bs/kontakt/">Kontakt stranica</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Pilot Dijital — Sva prava zadržana. Dizajn & softver. · <a href="../../../bs/privatnost/">Privatnost</a></div>
+  </div>
+</footer>
+
+<script>
+  const h=document.getElementById('hdr');
+  addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>10));
+</script>
+</body>
+</html>

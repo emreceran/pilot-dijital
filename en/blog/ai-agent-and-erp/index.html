@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0F2A44">
+<title>AI agents and ERP: from data entry to reporting</title>
+<meta name="description" content="Order entry, incoming invoice checks, stock movements and management reports: how does an AI agent work with ERP, how is the process set up, and how are permissions limited?">
+<link rel="canonical" href="https://emreceran.github.io/pilot-dijital/en/blog/ai-agent-and-erp/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI agents and ERP: order, invoice and reporting processes run by an agent">
+<meta property="og:description" content="Order entry, incoming invoice checks, stock movements and management reports: how does an AI agent work with ERP, how is the process set up, and how are permissions limited?">
+<meta property="og:url" content="https://emreceran.github.io/pilot-dijital/en/blog/ai-agent-and-erp/">
+<meta property="og:image" content="https://emreceran.github.io/pilot-dijital/assets/blog/ajan-erp-belgeler.jpg">
+<meta property="og:site_name" content="Pilot Dijital">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-12-04">
+<meta property="article:section" content="AI Agents">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI agents and ERP: order, invoice and reporting processes run by an agent">
+<meta name="twitter:description" content="Order entry, incoming invoice checks, stock movements and management reports: how does an AI agent work with ERP, how is the process set up, and how are permissions limited?">
+<meta name="twitter:image" content="https://emreceran.github.io/pilot-dijital/assets/blog/ajan-erp-belgeler.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"AI agents and ERP: order, invoice and reporting processes run by an agent","description":"Order entry, incoming invoice checks, stock movements and management reports: how does an AI agent work with ERP, how is the process set up, and how are permissions limited?","image":"https://emreceran.github.io/pilot-dijital/assets/blog/ajan-erp-belgeler.jpg","datePublished":"2026-12-04","dateModified":"2026-12-04","inLanguage":"en","author":{"@type":"Organization","name":"Pilot Dijital"},"publisher":{"@type":"Organization","name":"Pilot Dijital","logo":{"@type":"ImageObject","url":"https://emreceran.github.io/pilot-dijital/assets/icon-512.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://emreceran.github.io/pilot-dijital/en/blog/ai-agent-and-erp/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which ERP systems does an AI agent work with?","acceptedAnswer":{"@type":"Answer","text":"It can work directly with systems that have a programming interface (API); Odoo is one of them. With systems that have no interface, the agent works from exported Excel files or reports."}},{"@type":"Question","name":"Can the agent delete records in the system?","acceptedAnswer":{"@type":"Answer","text":"That permission is not granted during setup. The agent reads records and creates drafts; confirming and deleting stay with a person."}},{"@type":"Question","name":"Which process should we start with?","acceptedAnswer":{"@type":"Answer","text":"The one with the most manual data entry: in most companies, entering customer orders or supplier invoices into the system. In these processes the gain shows from the first week."}}],"inLanguage":"en"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../blog/blog.css">
+<!-- hreflang:bas -->
+<link rel="alternate" hreflang="tr" href="https://emreceran.github.io/pilot-dijital/blog/yapay-zeka-ajani-ve-erp/">
+<link rel="alternate" hreflang="en" href="https://emreceran.github.io/pilot-dijital/en/blog/ai-agent-and-erp/">
+<link rel="alternate" hreflang="az" href="https://emreceran.github.io/pilot-dijital/az/blog/suni-intellekt-agenti-ve-erp/">
+<link rel="alternate" hreflang="ar" href="https://emreceran.github.io/pilot-dijital/ar/blog/ai-agent-and-erp/">
+<link rel="alternate" hreflang="bs" href="https://emreceran.github.io/pilot-dijital/bs/blog/ai-agent-i-erp/">
+<link rel="alternate" hreflang="sr-ME" href="https://emreceran.github.io/pilot-dijital/me/blog/ai-agent-i-erp/">
+<link rel="alternate" hreflang="sq" href="https://emreceran.github.io/pilot-dijital/sq/blog/agjenti-ai-dhe-erp/">
+<link rel="alternate" hreflang="mk" href="https://emreceran.github.io/pilot-dijital/mk/blog/ai-agent-i-erp/">
+<link rel="alternate" hreflang="fr" href="https://emreceran.github.io/pilot-dijital/fr/blog/agent-ia-et-erp/">
+<link rel="alternate" hreflang="x-default" href="https://emreceran.github.io/pilot-dijital/en/blog/ai-agent-and-erp/">
+<!-- hreflang:son -->
+<!-- dil-stil:bas -->
+<style>
+.vl{position:relative;margin-inline-start:auto;font-size:.88rem}
+.vl+.btn{margin-inline-start:12px}
+.vl summary{list-style:none;cursor:pointer;padding:9px 12px;border:1px solid var(--border,#E6EAF0);border-radius:10px;color:var(--muted,#5B6575);font-weight:600;white-space:nowrap}
+.vl summary::-webkit-details-marker{display:none}
+.vl[open] summary,.vl summary:hover{color:var(--accent,#2563EB);border-color:var(--accent,#2563EB)}
+.vl div{position:absolute;top:calc(100% + 8px);inset-inline-end:0;background:var(--surface,#fff);border:1px solid var(--border,#E6EAF0);border-radius:12px;box-shadow:0 16px 40px rgba(15,23,42,.12);padding:6px;min-width:170px;z-index:60}
+.vl div a{display:block;padding:8px 12px;border-radius:8px;color:var(--text,#FFFFFF);font-weight:500;white-space:nowrap}
+.vl div a:hover,.vl div a[aria-current]{background:var(--surface2,#F5F7FA);color:var(--accent,#2563EB)}
+@media(max-width:520px){.vl summary{padding:8px 9px}.vl+.btn{margin-inline-start:8px;padding:9px 12px!important}}
+.nav-links{margin-inline-start:auto;margin-inline-end:26px}.vl{margin-inline-start:0}
+</style>
+<!-- dil-stil:son -->
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/pilot.css?v=8653b14c">
+<meta name="robots" content="noindex, follow">
+<script src="../../../assets/pilot.js?v=8653b14c"></script>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap">
+    <nav>
+      <a href="../../../en/" class="logo"><img class="logo-img" src="../../../assets/pilot-dijital-logo-koyu-zemin.svg" alt="Pilot Dijital"></a>
+      <div class="nav-links" id="pd-nav">
+        <div class="nav-item"><a href="../../../en/#hizmetler">Services ▾</a><div class="dropdown">
+          <a href="../../../en/services/odoo-erp/">Odoo ERP Consulting</a>
+    <a href="../../../en/services/ai-agents/">AI Agents</a>
+          <a href="../../../en/services/odoo-custom-modules/">Custom Odoo Modules</a>
+          <a href="../../../en/services/odoo-mobile-app/">Odoo Mobile App</a>
+          <a href="../../../en/services/field-sales-app/">Field Sales App</a>
+          <a href="../../../en/services/inventory-barcode/">Inventory & Barcode</a>
+          <a href="../../../en/services/task-management-field-crm/">Tasks & CRM</a>
+          <a href="../../../en/services/erp-solutions/">ERP Solutions</a>
+          <a href="../../../en/services/digital-transformation/">Digital Transformation</a>
+          <a href="../../../en/services/website-crm/">Web & CRM</a>
+          <a href="../../../en/digital-visibility-package/">Digital Visibility Package</a></div></div>
+        <div class="nav-item"><a href="../../../en/#isler">Solutions ▾</a><div class="dropdown">
+          <a href="../../../en/solutions/manufacturing/">Manufacturing ERP</a>
+          <a href="../../../en/solutions/engineering/">Engineering & Contracting</a>
+          <a href="../../../en/solutions/architecture/">Architecture</a>
+    <a href="../../../en/solutions/north-africa/">North Africa</a></div></div>
+        <a href="../../../en/clients/">Clients</a>
+        <a href="../../../en/tools/">Tools</a>
+        <a href="../../../en/blog/" class="active">Blog</a>
+        <a href="../../../en/contact/">Contact</a>
+      </div>
+      <!-- dil-secici:bas --><details class="vl"><summary aria-label="Language">EN ▾</summary><div><a href="../../../blog/yapay-zeka-ajani-ve-erp/" hreflang="tr" lang="tr">Türkçe</a><a href="../../../en/blog/ai-agent-and-erp/" hreflang="en" lang="en" aria-current="true">English</a><a href="../../../az/blog/suni-intellekt-agenti-ve-erp/" hreflang="az" lang="az">Azərbaycanca</a><a href="../../../ar/blog/ai-agent-and-erp/" hreflang="ar" lang="ar">العربية</a><a href="../../../bs/blog/ai-agent-i-erp/" hreflang="bs" lang="bs">Bosanski</a><a href="../../../me/blog/ai-agent-i-erp/" hreflang="sr-ME" lang="sr-Latn-ME">Crnogorski</a><a href="../../../sq/blog/agjenti-ai-dhe-erp/" hreflang="sq" lang="sq">Shqip</a><a href="../../../mk/blog/ai-agent-i-erp/" hreflang="mk" lang="mk">Македонски</a><a href="../../../fr/blog/agent-ia-et-erp/" hreflang="fr" lang="fr">Français</a></div></details><!-- dil-secici:son -->
+      <button type="button" class="pd-menu" aria-label="Menu" aria-expanded="false" aria-controls="pd-nav"><i></i><i></i><i></i></button>
+      <a href="../../../en/contact/" class="btn btn-primary" style="padding:10px 22px">Get a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<article class="article">
+  <a href="../../../en/blog/" class="back">← All articles</a>
+  <div class="kicker" style="margin-top:22px">AI Agents</div>
+  <h1>AI agents and ERP: order, invoice and reporting processes run by an agent</h1>
+  <div class="ameta"><span>4 December 2026</span><span>·</span><span>6 min read</span></div>
+
+  <p class="lead">An ERP system gathers all of a company's records in one place, but someone still has to enter them. Incoming order emails, supplier invoices, delivery notes and weekly reports are still processed by hand in most companies. This article explains how an AI agent works alongside ERP and which processes can be run this way.</p>
+
+  <figure>
+    <img src="../../../assets/blog/ajan-erp-belgeler.jpg" alt="Invoices, a calculator, a keyboard and a coffee cup on a desk" width="960" height="540">
+  </figure>
+
+  <h2>You have ERP, but data entry is still manual</h2>
+  <p>The most common complaint in companies that have set up ERP is this: the system is good, but entering data into it takes time. The lines of a customer order are typed into the system one by one from an email. A supplier invoice arrives as a PDF, and someone opens it and enters the lines. At month end, several spreadsheets are combined again for the management report. And when records are missing or entered late, the picture ERP shows does not reflect reality.</p>
+
+  <h2>What does the agent do in ERP?</h2>
+  <p>The agent accesses ERP like a user, but only for the tasks it is allowed to do. It reads the document, finds the related record in the system and prepares a draft record. The authority to confirm usually stays with a person.</p>
+  <ul>
+    <li><strong>Order entry:</strong> reads an order sent by the customer by email or in Excel, matches the customer and products, and opens a draft sales order.</li>
+    <li><strong>Incoming invoices:</strong> compares the supplier invoice with the purchase order and delivery note; flags any quantity or price difference.</li>
+    <li><strong>Stock and shipping:</strong> prepares stock movements from delivery notes and receipts, and lists incomplete deliveries.</li>
+    <li><strong>Reporting:</strong> answers questions like "which projects went over budget this month?" from ERP data, and prepares the weekly management report.</li>
+    <li><strong>Follow-up:</strong> finds overdue receivables, unanswered quotes and delayed jobs, and creates tasks for the people responsible.</li>
+  </ul>
+
+  <h2>How do you get a process in ERP running with an agent?</h2>
+  <ol>
+    <li><strong>Pick the process:</strong> start with the process that has the most manual data entry and causes the most delays; in most companies this is order entry or incoming invoices.</li>
+    <li><strong>Limit permissions:</strong> define which records the agent can read and which it can open as drafts. Do not grant delete or confirm permissions.</li>
+    <li><strong>Write the matching rules:</strong> how do customer and product names appear in documents, and how are they recorded in the system? The agent learns this matching from the rules and past records.</li>
+    <li><strong>Set up an approval screen:</strong> the drafts prepared by the agent are collected in a list; the responsible person checks and approves them.</li>
+    <li><strong>Monitor:</strong> what the agent did on each record is written to a log; who approved what can be seen afterwards.</li>
+  </ol>
+
+  <h2>Why ERP first, then the agent?</h2>
+  <p>For an agent to be useful, data has to sit in one well-organized place. If customer, product, price and project information is spread across scattered Excel files, the agent works in a scattered way too. That is why a well-built ERP is the best foundation for an agent: the agent reads data from a known structure and writes to a known structure. For companies not yet using ERP, an agent is also useful when moving from Excel to ERP, cleaning up and transferring the old data.</p>
+
+  <h2>Security and logging</h2>
+  <p>The agent cannot go beyond the user permissions it is given. Which server will process company data is decided from the start, and every action the agent takes is recorded in ERP. For processes involving personal data, which information will be processed is defined separately under KVKK (Turkish data protection law) rules.</p>
+
+  <h2>Frequently asked questions</h2>
+<h3>Which ERP systems does an AI agent work with?</h3>
+<p>It can work directly with systems that have a programming interface (API); Odoo is one of them. With systems that have no interface, the agent works from exported Excel files or reports.</p>
+<h3>Can the agent delete records in the system?</h3>
+<p>That permission is not granted during setup. The agent reads records and creates drafts; confirming and deleting stay with a person.</p>
+<h3>Which process should we start with?</h3>
+<p>The one with the most manual data entry: in most companies, entering customer orders or supplier invoices into the system. In these processes the gain shows from the first week.</p>
+
+  <p class="ilgili-hizmet"><strong>Related services:</strong> <a href="../../../en/services/ai-agents/">AI agent setup</a>, <a href="../../../en/services/erp-solutions/">ERP solutions for small and mid-sized businesses</a>.</p>
+
+  <div class="cta-box">
+    <h3>Let's reduce data entry in your ERP</h3>
+    <p>Let's find the record you enter by hand most often, together.</p>
+    <a href="../../../en/contact/" class="btn btn-primary">Let's Talk About Your Project</a>
+  </div>
+</article>
+
+<div class="related">
+  <h4>Related articles</h4>
+  <a href="../../../en/blog/handing-business-processes-to-ai-agents/">How to hand processes over to AI agents: 5 steps →</a>
+  <a href="../../../en/blog/excel-to-erp/">From Excel to ERP: why spreadsheets stop being enough →</a>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-brand">
+        <a href="../../../en/" class="logo"><img class="logo-img" src="../../../assets/pilot-dijital-logo-koyu-zemin.svg" alt="Pilot Dijital"></a>
+        <p>End-to-end digital solutions in ERP, mobile and web. From idea to product, from one team.</p>
+      </div>
+      <div class="col">
+        <h4>Services</h4>
+        <a href="../../../en/services/odoo-erp/">Odoo ERP Consulting</a>
+    <a href="../../../en/services/ai-agents/">AI Agents</a>
+        <a href="../../../en/services/odoo-custom-modules/">Custom Odoo Modules</a>
+        <a href="../../../en/services/odoo-mobile-app/">Odoo Mobile App</a>
+        <a href="../../../en/services/field-sales-app/">Field Sales App</a>
+        <a href="../../../en/services/inventory-barcode/">Inventory & Barcode</a>
+        <a href="../../../en/services/task-management-field-crm/">Tasks & CRM</a>
+        <a href="../../../en/services/erp-solutions/">ERP Solutions</a>
+        <a href="../../../en/services/digital-transformation/">Digital Transformation</a>
+        <a href="../../../en/services/website-crm/">Web & CRM</a>
+      </div>
+      <div class="col">
+        <h4>Solutions</h4>
+        <a href="../../../en/solutions/manufacturing/">Manufacturing ERP</a>
+        <a href="../../../en/solutions/engineering/">Engineering & Contracting</a>
+        <a href="../../../en/solutions/architecture/">Architecture</a>
+    <a href="../../../en/solutions/north-africa/">North Africa</a>
+      </div>
+      <div class="col">
+        <h4>Company</h4>
+        <a href="../../../en/#surec">Process</a>
+        <a href="../../../en/#neden">Why Us</a>
+        <a href="../../../en/#isler">Work</a>
+        <a href="../../../en/blog/">Blog</a>
+      </div>
+      <div class="col">
+        <h4>Contact</h4>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=İçerenköy+Eryılmazlar+Sokak+No+3+Ataşehir+İstanbul" target="_blank" rel="noopener">İçerenköy, Eryılmazlar Sk.<br>No:3 D:11, 34752 Ataşehir/İstanbul</a>
+        
+        <a href="../../../en/contact/">Contact page</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Pilot Dijital — All rights reserved. Design & Software. · <a href="../../../en/privacy/">Privacy</a></div>
+  </div>
+</footer>
+
+<script>
+  const h=document.getElementById('hdr');
+  addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>10));
+</script>
+</body>
+</html>

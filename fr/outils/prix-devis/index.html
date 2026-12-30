@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0F2A44">
+<title>Calcul du prix de devis et de la marge | Pilot Dijital</title>
+<meta name="description" content="Le bon prix de vente à partir du coût et de la marge cible : majoration ou marge, ce qu&#x27;une remise enlève à la marge et les ventes en plus pour compenser.">
+<link rel="canonical" href="https://emreceran.github.io/pilot-dijital/fr/outils/prix-devis/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calcul du prix de devis et de la marge | Pilot Dijital">
+<meta property="og:description" content="Le bon prix de vente à partir du coût et de la marge cible : majoration ou marge, ce qu&#x27;une remise enlève à la marge et les ventes en plus pour compenser.">
+<meta property="og:url" content="https://emreceran.github.io/pilot-dijital/fr/outils/prix-devis/">
+<meta property="og:site_name" content="Pilot Dijital">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Calcul du prix de devis et de la marge | Pilot Dijital">
+<meta name="twitter:description" content="Le bon prix de vente à partir du coût et de la marge cible : majoration ou marge, ce qu&#x27;une remise enlève à la marge et les ventes en plus pour compenser.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"Calculateur de prix de devis et de marge","description":"Le bon prix de vente à partir du coût et de la marge cible : majoration ou marge, ce qu'une remise enlève à la marge et les ventes en plus pour compenser.","url":"https://emreceran.github.io/pilot-dijital/fr/outils/prix-devis/","inLanguage":"fr","publisher":{"@type":"Organization","name":"Pilot Dijital"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Marge et majoration sur le coût, n'est-ce pas la même chose ?","acceptedAnswer":{"@type":"Answer","text":"Non. La marge est le bénéfice rapporté au prix de vente ; la majoration est le bénéfice rapporté au coût. Si vous ajoutez 25 % à un produit qui coûte 100, vous le vendez 125, mais votre marge est de 20 %. Pour une marge de 25 %, le prix doit être de 133,3."}},{"@type":"Question","name":"Que dois-je inclure dans le coût ?","acceptedAnswer":{"@type":"Answer","text":"En plus des matières, incluez les heures de main-d'œuvre, la sous-traitance et le transport s'il y en a, et la part de frais généraux qui revient au produit ou à l'affaire. Pour la main-d'œuvre, vous pouvez utiliser l'outil de coût horaire. Un prix calculé sur des coûts incomplets sera trop bas, aussi juste que soit la formule."}},{"@type":"Question","name":"Pourquoi une remise de 10 % peut-elle emporter la moitié de votre marge ?","acceptedAnswer":{"@type":"Answer","text":"La remise se retire du prix, mais le coût, lui, ne bouge pas. Toute la remise sort donc de la marge. Avec une marge de 25 %, une remise de 10 % réduit le bénéfice unitaire de plus d'un tiers ; pour garder le même bénéfice total, il faut vendre beaucoup plus."}},{"@type":"Question","name":"Les chiffres que je saisis sont-ils envoyés quelque part ?","acceptedAnswer":{"@type":"Answer","text":"Non, sauf si vous les envoyez. Le calcul se fait entièrement dans votre navigateur et rien n'est enregistré. Vos chiffres ne nous parviennent que si vous remplissez et envoyez le formulaire « Évaluer mon résultat », pour que nous puissions vous répondre."}}],"inLanguage":"fr"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../blog/blog.css">
+<link rel="stylesheet" href="../../../araclar/arac.css">
+<!-- hreflang:bas -->
+<link rel="alternate" hreflang="tr" href="https://emreceran.github.io/pilot-dijital/araclar/teklif-fiyati/">
+<link rel="alternate" hreflang="en" href="https://emreceran.github.io/pilot-dijital/en/tools/quote-pricing/">
+<link rel="alternate" hreflang="az" href="https://emreceran.github.io/pilot-dijital/az/aletler/teklif-qiymeti/">
+<link rel="alternate" hreflang="ar" href="https://emreceran.github.io/pilot-dijital/ar/tools/quote-pricing/">
+<link rel="alternate" hreflang="bs" href="https://emreceran.github.io/pilot-dijital/bs/alati/cijena-ponude/">
+<link rel="alternate" hreflang="sr-ME" href="https://emreceran.github.io/pilot-dijital/me/alati/cijena-ponude-marza/">
+<link rel="alternate" hreflang="sq" href="https://emreceran.github.io/pilot-dijital/sq/mjete/cmimi-i-ofertes/">
+<link rel="alternate" hreflang="mk" href="https://emreceran.github.io/pilot-dijital/mk/alatki/cena-na-ponuda/">
+<link rel="alternate" hreflang="fr" href="https://emreceran.github.io/pilot-dijital/fr/outils/prix-devis/">
+<link rel="alternate" hreflang="x-default" href="https://emreceran.github.io/pilot-dijital/en/tools/quote-pricing/">
+<!-- hreflang:son -->
+<!-- dil-stil:bas -->
+<style>
+.vl{position:relative;margin-inline-start:auto;font-size:.88rem}
+.vl+.btn{margin-inline-start:12px}
+.vl summary{list-style:none;cursor:pointer;padding:9px 12px;border:1px solid var(--border,#E6EAF0);border-radius:10px;color:var(--muted,#5B6575);font-weight:600;white-space:nowrap}
+.vl summary::-webkit-details-marker{display:none}
+.vl[open] summary,.vl summary:hover{color:var(--accent,#2563EB);border-color:var(--accent,#2563EB)}
+.vl div{position:absolute;top:calc(100% + 8px);inset-inline-end:0;background:var(--surface,#fff);border:1px solid var(--border,#E6EAF0);border-radius:12px;box-shadow:0 16px 40px rgba(15,23,42,.12);padding:6px;min-width:170px;z-index:60}
+.vl div a{display:block;padding:8px 12px;border-radius:8px;color:var(--text,#FFFFFF);font-weight:500;white-space:nowrap}
+.vl div a:hover,.vl div a[aria-current]{background:var(--surface2,#F5F7FA);color:var(--accent,#2563EB)}
+@media(max-width:520px){.vl summary{padding:8px 9px}.vl+.btn{margin-inline-start:8px;padding:9px 12px!important}}
+.nav-links{margin-inline-start:auto;margin-inline-end:26px}.vl{margin-inline-start:0}
+</style>
+<!-- dil-stil:son -->
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../assets/pilot.css?v=8653b14c">
+<meta name="robots" content="noindex, follow">
+<script src="../../../assets/pilot.js?v=8653b14c"></script>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap">
+    <nav>
+      <a href="../../../fr/" class="logo"><img class="logo-img" src="../../../assets/pilot-dijital-logo-koyu-zemin.svg" alt="Pilot Dijital"></a>
+      <div class="nav-links" id="pd-nav">
+        <div class="nav-item"><a href="../../../fr/#hizmetler">Services ▾</a><div class="dropdown">
+          <a href="../../../fr/services/odoo-erp/">Conseil Odoo ERP</a>
+    <a href="../../../fr/services/agents-ia/">Agents IA</a>
+          <a href="../../../fr/services/modules-odoo-sur-mesure/">Modules Odoo sur mesure</a>
+          <a href="../../../fr/services/application-mobile-odoo/">Application mobile Odoo</a>
+          <a href="../../../fr/services/application-vente-terrain/">Application de vente terrain</a>
+          <a href="../../../fr/services/gestion-stock-code-barres/">Stock & codes-barres</a>
+          <a href="../../../fr/services/gestion-taches-crm-terrain/">Tâches & CRM</a>
+          <a href="../../../fr/services/solutions-erp/">Solutions ERP</a>
+          <a href="../../../fr/services/transformation-digitale/">Transformation digitale</a>
+          <a href="../../../fr/services/site-web-crm/">Web & CRM</a>
+          <a href="../../../fr/forfait-visibilite-digitale/">Forfait visibilité digitale</a></div></div>
+        <div class="nav-item"><a href="../../../fr/#isler">Solutions ▾</a><div class="dropdown">
+          <a href="../../../fr/solutions/industrie/">ERP de production</a>
+          <a href="../../../fr/solutions/ingenierie/">Ingénierie & entreprises de travaux</a>
+          <a href="../../../fr/solutions/architecture/">Architecture</a>
+    <a href="../../../fr/solutions/afrique-du-nord/">Afrique du Nord</a></div></div>
+        <a href="../../../fr/references/">Références</a>
+        <a href="../../../fr/outils/" class="active">Outils</a>
+        <a href="../../../fr/blog/">Blog</a>
+        <a href="../../../fr/contact/">Contact</a>
+      </div>
+      <!-- dil-secici:bas --><details class="vl"><summary aria-label="Language">FR ▾</summary><div><a href="../../../araclar/teklif-fiyati/" hreflang="tr" lang="tr">Türkçe</a><a href="../../../en/tools/quote-pricing/" hreflang="en" lang="en">English</a><a href="../../../az/aletler/teklif-qiymeti/" hreflang="az" lang="az">Azərbaycanca</a><a href="../../../ar/tools/quote-pricing/" hreflang="ar" lang="ar">العربية</a><a href="../../../bs/alati/cijena-ponude/" hreflang="bs" lang="bs">Bosanski</a><a href="../../../me/alati/cijena-ponude-marza/" hreflang="sr-ME" lang="sr-Latn-ME">Crnogorski</a><a href="../../../sq/mjete/cmimi-i-ofertes/" hreflang="sq" lang="sq">Shqip</a><a href="../../../mk/alatki/cena-na-ponuda/" hreflang="mk" lang="mk">Македонски</a><a href="../../../fr/outils/prix-devis/" hreflang="fr" lang="fr" aria-current="true">Français</a></div></details><!-- dil-secici:son -->
+      <button type="button" class="pd-menu" aria-label="Menu" aria-expanded="false" aria-controls="pd-nav"><i></i><i></i><i></i></button>
+      <a href="../../../fr/contact/" class="btn btn-primary" style="padding:10px 22px">Demander un devis</a>
+    </nav>
+  </div>
+</header>
+
+<main class="tool">
+  <a href="../../../fr/outils/" class="back">← Tous les outils</a>
+  <div class="kicker" style="margin-top:22px">Outil gratuit</div>
+  <h1>Calculateur de prix de devis et de marge</h1>
+  <p class="lead">Saisissez votre coût et la marge que vous visez. L'outil montre le bon prix de vente, là où ajouter un pourcentage au coût vous induit en erreur et ce qu'une remise enlève à la marge.</p>
+  <div class="tgrid">
+    <form class="panel" id="tf" onsubmit="return false">
+      <h2>Produit ou affaire</h2>
+      <div class="alan"><label for="maliyet">Coût total</label><div class="girdi"><input id="maliyet" type="number" inputmode="decimal" min="0" step="any"><span>¤</span></div><small>Matières, main-d'œuvre, sous-traitance, transport et part de frais généraux compris. Coût unitaire pour un produit, coût total pour une affaire.</small></div>
+      <div class="alan"><label for="hedefMarj">Marge cible</label><div class="girdi"><input id="hedefMarj" type="number" inputmode="decimal" min="0" step="any"><span>%</span></div><small>Le bénéfice rapporté au prix de vente.</small></div>
+      <div class="alan"><label for="iskonto">Remise accordée au client</label><div class="girdi"><input id="iskonto" type="number" inputmode="decimal" min="0" step="any"><span>%</span></div><small>Le taux retiré du prix lors d'une négociation ou d'une promotion. Indiquez 0 s'il n'y en a pas.</small></div>
+    </form>
+    <section class="panel sonuc" aria-live="polite">
+      <h2>Résultat</h2>
+      <div class="buyuk">
+        <div class="kutu ana"><div class="ad">Prix de vente pour la marge cible</div><div class="deger" id="dogruFiyat">–</div><div class="alt" id="dogruMarj"></div></div>
+        <div class="kutu"><div class="ad">Prix après remise</div><div class="deger" id="iskFiyat">–</div><div class="alt" id="iskMarj"></div></div>
+      </div>
+      <p class="yorum" id="tfYorum"></p>
+      <div class="satir"><span>Prix en ajoutant le même pourcentage au coût</span><b id="ekleFiyat">–</b></div>
+      <div class="satir"><span>Marge réelle à ce prix</span><b id="ekleMarj">–</b></div>
+      <div class="satir"><span>Majoration nécessaire pour la marge cible</span><b id="gerekEkle">–</b></div>
+      <div class="satir"><span>Bénéfice unitaire avant / après remise</span><b id="birimKar">–</b></div>
+      <div class="satir"><span>Ventes supplémentaires pour compenser la remise</span><b id="telafi">–</b></div>
+      <p class="not">Le calcul se fait dans votre navigateur ; vos chiffres ne vont nulle part si vous ne les envoyez pas.</p>
+    </section>
+  </div>
+  <div class="indir"><p><strong>Pour préparer tous vos devis dans un seul fichier</strong>Un formulaire de devis qui reprend les prix de la liste produits, un contrôle de marge à chaque ligne et un registre des devis gagnés / perdus.</p><a class="btn btn-cizgi" href="../../../araclar/sablonlar/teklif-hazirlama-tr.xlsx" data-en-href="../../../araclar/sablonlar/teklif-hazirlama-en.xlsx" download>Télécharger le modèle Excel</a></div>
+</main>
+<div class="aciklama"><div class="degerlendir">
+  <div><h3>Que signifie ce résultat pour vous ?</h3>
+  <p>Envoyez-nous vos chiffres et le résultat ; nous les étudions et revenons vers vous sous un jour ouvré. Gratuit et sans engagement.</p></div>
+  <button type="button" class="btn btn-primary" data-degerlendir>Évaluer mon résultat</button>
+</div></div>
+<div id="metin" hidden><span data-k="marj">marge {m}</span><span data-k="yEkle">Si vous ajoutez {h} au coût, le prix est de {e}, mais votre marge est de {g}, pas de {h}. Pour la marge visée, le prix devrait être de {f} ; chaque vente manque {k}.</span><span data-k="yIsk"> Avec une remise de {i}, la marge baisse de {s}. Pour garder le même bénéfice total, il faut vendre {a} de plus.</span><span data-k="yIskZarar"> Avec une remise de {i}, le prix passe sous le coût : à ce niveau de remise, chaque vente perd de l'argent.</span><span data-k="yok">impossible à compenser</span></div>
+
+<section class="aciklama">
+  <h2>Comment le calcul est-il fait ?</h2>
+  <ul>
+    <li><strong>Prix pour la marge cible</strong> = coût ÷ (1 − marge cible)</li>
+    <li><strong>Prix obtenu par majoration du coût</strong> = coût × (1 + majoration). La marge à ce prix est toujours inférieure à la majoration appliquée.</li>
+    <li><strong>Marge après remise</strong> = 1 − coût ÷ (prix × (1 − remise))</li>
+    <li><strong>Ventes supplémentaires pour compenser</strong> = bénéfice unitaire avant remise ÷ bénéfice unitaire après remise − 1</li>
+  </ul>
+  <h3>Marge et majoration correspondante</h3>
+  <table class="tablo">
+    <tr><th>Marge visée</th><th>Majoration sur le coût</th></tr>
+    <tr><td>%10</td><td>%11,1</td></tr>
+    <tr><td>%15</td><td>%17,6</td></tr>
+    <tr><td>%20</td><td>%25</td></tr>
+    <tr><td>%25</td><td>%33,3</td></tr>
+    <tr><td>%30</td><td>%42,9</td></tr>
+    <tr><td>%40</td><td>%66,7</td></tr>
+  </table>
+  <p>L'erreur la plus fréquente dans un devis est de traiter la marge cible comme un pourcentage ajouté au coût. La deuxième est d'oublier les heures de main-d'œuvre et les frais généraux dans le coût. Les deux réunies, et la marge de fin d'année est bien inférieure à l'objectif. Si prix et coûts viennent du même endroit quand vous préparez un devis, la marge de chaque ligne est visible avant l'envoi. Plus de détails dans l'article <a href="../../../fr/blog/processus-devis/">le temps et la marge perdus dans la préparation des devis</a>.</p>
+  <h2>Questions fréquentes</h2>
+<h3>Marge et majoration sur le coût, n'est-ce pas la même chose ?</h3>
+<p>Non. La marge est le bénéfice rapporté au prix de vente ; la majoration est le bénéfice rapporté au coût. Si vous ajoutez 25 % à un produit qui coûte 100, vous le vendez 125, mais votre marge est de 20 %. Pour une marge de 25 %, le prix doit être de 133,3.</p>
+<h3>Que dois-je inclure dans le coût ?</h3>
+<p>En plus des matières, incluez les heures de main-d'œuvre, la sous-traitance et le transport s'il y en a, et la part de frais généraux qui revient au produit ou à l'affaire. Pour la main-d'œuvre, vous pouvez utiliser l'<a href="../../../fr/outils/cout-horaire/">outil de coût horaire</a>. Un prix calculé sur des coûts incomplets sera trop bas, aussi juste que soit la formule.</p>
+<h3>Pourquoi une remise de 10 % peut-elle emporter la moitié de votre marge ?</h3>
+<p>La remise se retire du prix, mais le coût, lui, ne bouge pas. Toute la remise sort donc de la marge. Avec une marge de 25 %, une remise de 10 % réduit le bénéfice unitaire de plus d'un tiers ; pour garder le même bénéfice total, il faut vendre beaucoup plus.</p>
+<h3>Les chiffres que je saisis sont-ils envoyés quelque part ?</h3>
+<p>Non, sauf si vous les envoyez. Le calcul se fait entièrement dans votre navigateur et rien n'est enregistré. Vos chiffres ne nous parviennent que si vous remplissez et envoyez le formulaire « Évaluer mon résultat », pour que nous puissions vous répondre.</p>
+
+</section>
+<div class="aciklama">
+  <div class="cta-box">
+    <h3>Des devis prêts en quelques minutes, avec la bonne marge</h3>
+    <p>Mettons en place un système où produits, prix et coûts sont au même endroit et où la marge de chaque devis est visible avant l'envoi.</p>
+    <a href="../../../fr/contact/" class="btn btn-primary">Parlons-en</a>
+  </div>
+
+</div>
+<div class="related">
+  <h4>Articles liés</h4>
+  <a href="../../../fr/blog/processus-devis/">Le temps et la marge perdus dans la préparation des devis →</a>
+  <a href="../../../fr/blog/mesurer-rentabilite-projets/">Comment mesurer la rentabilité d'un projet ? →</a>
+</div>
+<!-- rapor-tanitim:bas --><div class="aciklama"><div class="degerlendir">
+  <div><h3>Rapport de digitalisation gratuit</h3>
+  <p>Décrivez votre activité en quelques étapes : nous vous envoyons par e-mail un rapport indiquant quel logiciel il vous faut pour quelle partie de votre travail et par où commencer.</p></div>
+  <a href="../../../fr/rapport-digitalisation-gratuit/" class="btn btn-primary">Demander mon rapport</a>
+</div></div><!-- rapor-tanitim:son -->
+
+<dialog class="pencere" id="aracPencere" aria-labelledby="penBaslik">
+  <form id="aracForm" name="arac-form" method="POST" novalidate>
+    <input type="hidden" name="form-name" value="arac-form">
+    <input type="hidden" name="tur"><input type="hidden" name="sablon"><input type="hidden" name="dil"><input type="hidden" name="sayfa"><input type="hidden" name="arac">
+    <textarea name="sonuc" hidden></textarea>
+    <button type="button" class="kapat" id="penKapat" aria-label="Fermer">×</button>
+    <h2 id="penBaslik">Télécharger le modèle</h2>
+    <p id="penMetin"></p>
+    <div class="iki">
+      <div class="alan"><label id="pf-ad-e">Nom et prénom *</label><div class="girdi"><input id="pf-ad" name="ad" type="text" aria-labelledby="pf-ad-e" required autocomplete="name"></div></div>
+      <div class="alan"><label id="pf-firma-e">Entreprise *</label><div class="girdi"><input id="pf-firma" name="firma" type="text" aria-labelledby="pf-firma-e" required autocomplete="organization"></div></div>
+    </div>
+    <div class="iki">
+      <div class="alan"><label id="pf-eposta-e">E-mail *</label><div class="girdi"><input id="pf-eposta" name="eposta" type="email" aria-labelledby="pf-eposta-e" required autocomplete="email"></div></div>
+      <div class="alan"><label id="pf-telefon-e">Téléphone</label><div class="girdi"><input id="pf-telefon" name="telefon" type="tel" aria-labelledby="pf-telefon-e" autocomplete="tel"></div></div>
+    </div>
+    <div class="iki">
+      <div class="alan"><label id="pf-sektor-e">Secteur</label><div class="girdi"><select id="pf-sektor" name="sektor" aria-labelledby="pf-sektor-e"><option value="">Choisir</option><option value="Üretim">Industrie / production</option><option value="Proje / taahhüt / inşaat">Projets / entreprise générale / BTP</option><option value="Mühendislik / mimarlık">Ingénierie / architecture</option><option value="Ticaret / dağıtım">Commerce / distribution</option><option value="Hizmet">Services</option><option value="Diğer">Autre</option></select></div></div>
+      <div class="alan"><label id="pf-calisan-e">Nombre de salariés</label><div class="girdi"><select id="pf-calisan" name="calisan" aria-labelledby="pf-calisan-e"><option value="">Choisir</option><option value="1–10">1–10</option><option value="11–50">11–50</option><option value="51–200">51–200</option><option value="200+">200+</option></select></div></div>
+    </div>
+    <div class="alan pf-not"><label id="pf-not-e">Autre chose à ajouter ?</label><div class="girdi"><textarea id="pf-not" name="not" rows="3" aria-labelledby="pf-not-e"></textarea></div></div>
+    <label class="onay"><input type="checkbox" name="izin" value="Evet" required><span>J'ai lu la <a href="../../../fr/confidentialite/" target="_blank" rel="noopener">politique de confidentialité</a>. Je donne mon consentement explicite au traitement de mes données afin d'être contacté(e), et à leur transfert à l'étranger via des prestataires de services.</span></label>
+    <div class="hp" aria-hidden="true"><label>Laissez ce champ vide<input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <div class="robot"></div>
+    <button type="submit" class="btn btn-primary" id="penDugme">Télécharger</button>
+    <p class="form-durum" id="penDurum" role="status" aria-live="polite"></p>
+  </form>
+  <div id="formMetin" hidden>
+    <span data-k="fIndBaslik">Télécharger le modèle</span>
+    <span data-k="fIndMetin">Laissez vos coordonnées et le téléchargement démarre aussitôt. Nous les demandons pour vous prévenir quand de nouveaux modèles et outils sortent, et pour répondre à vos questions.</span>
+    <span data-k="fIndDugme">Envoyer et télécharger</span>
+    <span data-k="fDegBaslik">Examinons votre résultat ensemble</span>
+    <span data-k="fDegMetin">Laissez vos coordonnées ; les chiffres saisis et le résultat nous parviendront, et nous revenons vers vous sous un jour ouvré. Gratuit et sans engagement.</span>
+    <span data-k="fDegDugme">Envoyer</span>
+    <span data-k="fEksik">Veuillez indiquer vos nom et prénom, votre entreprise et une adresse e-mail valide, puis cocher la case de consentement.</span>
+    <span data-k="fRobot">Veuillez cocher la case « Je ne suis pas un robot ».</span>
+    <span data-k="fGonder">Envoi en cours…</span>
+    <span data-k="fIndOk">Merci, le téléchargement a commencé. Sinon, téléchargez ici :</span>
+    <span data-k="fIndLink">Télécharger le fichier Excel</span>
+    <span data-k="fDegOk">Merci, nous avons bien reçu vos coordonnées et votre résultat. Nous revenons vers vous sous un jour ouvré.</span>
+    <span data-k="fHata">Une erreur s’est produite. Veuillez réessayer dans un instant.</span>
+  </div>
+</dialog>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-brand">
+        <a href="../../../fr/" class="logo"><img class="logo-img" src="../../../assets/pilot-dijital-logo-koyu-zemin.svg" alt="Pilot Dijital"></a>
+        <p>Des solutions numériques de bout en bout : ERP, mobile et web. De l'idée au produit, avec une seule équipe.</p>
+      </div>
+      <div class="col">
+        <h4>Services</h4>
+        <a href="../../../fr/services/odoo-erp/">Conseil Odoo ERP</a>
+    <a href="../../../fr/services/agents-ia/">Agents IA</a>
+        <a href="../../../fr/services/modules-odoo-sur-mesure/">Modules Odoo sur mesure</a>
+        <a href="../../../fr/services/application-mobile-odoo/">Application mobile Odoo</a>
+        <a href="../../../fr/services/application-vente-terrain/">Application de vente terrain</a>
+        <a href="../../../fr/services/gestion-stock-code-barres/">Stock & codes-barres</a>
+        <a href="../../../fr/services/gestion-taches-crm-terrain/">Tâches & CRM</a>
+        <a href="../../../fr/services/solutions-erp/">Solutions ERP</a>
+        <a href="../../../fr/services/transformation-digitale/">Transformation digitale</a>
+        <a href="../../../fr/services/site-web-crm/">Web & CRM</a>
+      </div>
+      <div class="col">
+        <h4>Solutions</h4>
+        <a href="../../../fr/solutions/industrie/">ERP de production</a>
+        <a href="../../../fr/solutions/ingenierie/">Ingénierie & entreprises de travaux</a>
+        <a href="../../../fr/solutions/architecture/">Architecture</a>
+    <a href="../../../fr/solutions/afrique-du-nord/">Afrique du Nord</a>
+      </div>
+      <div class="col">
+        <h4>Entreprise</h4>
+        <a href="../../../fr/#surec">Processus</a>
+        <a href="../../../fr/#neden">Pourquoi nous</a>
+        <a href="../../../fr/#isler">Réalisations</a>
+        <a href="../../../fr/blog/">Blog</a>
+      </div>
+      <div class="col">
+        <h4>Contact</h4>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=İçerenköy+Eryılmazlar+Sokak+No+3+Ataşehir+İstanbul" target="_blank" rel="noopener">İçerenköy, Eryılmazlar Sk.<br>No:3 D:11, 34752 Ataşehir/İstanbul</a>
+        
+        <a href="../../../fr/contact/">Page contact</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Pilot Dijital — Tous droits réservés. Design & Logiciel. · <a href="../../../fr/confidentialite/">Confidentialité</a></div>
+  </div>
+</footer>
+
+<script>
+  const h=document.getElementById('hdr');
+  addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>10));
+</script>
+<script src="../../../araclar/arac.js" defer></script>
+</body>
+</html>
